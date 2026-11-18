@@ -45,7 +45,12 @@ desktop.ini
 
 # Archives
 *.zip
+!archive/2026-11-18/baseline.zip
 test_repro_out/
+
+# Reassessment build and generated local reports
+repro_out/
+.build/
 
 # External research domains (tracked in AXIOM repo)
 knot-theory/

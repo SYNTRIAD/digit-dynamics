@@ -1,0 +1,522 @@
+[
+  {
+    "source": "ARCHITECTURE.md",
+    "target": "LICENSE",
+    "external": false
+  },
+  {
+    "source": "EN/ARCHITECTURE.md",
+    "target": "docs/ROADMAP_SUBMISSION.md",
+    "external": false
+  },
+  {
+    "source": "EN/ARCHITECTURE.md",
+    "target": "docs/roadmap.md",
+    "external": false
+  },
+  {
+    "source": "EN/README.md",
+    "target": "docs/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md",
+    "external": false
+  },
+  {
+    "source": "EN/README.md",
+    "target": "docs/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md",
+    "external": false
+  },
+  {
+    "source": "EN/README.md",
+    "target": "docs/WHAT_WE_DISCOVERED.md",
+    "external": false
+  },
+  {
+    "source": "EN/README.md",
+    "target": "docs/claude-opus-isomorphism-reasoning-pattern.md",
+    "external": false
+  },
+  {
+    "source": "EN/README.md",
+    "target": "docs/ADVERSARIAL_AUDIT_REPORT.md",
+    "external": false
+  },
+  {
+    "source": "EN/README.md",
+    "target": "papers/paper_A.pdf",
+    "external": false
+  },
+  {
+    "source": "EN/README.md",
+    "target": "papers/paper_B.pdf",
+    "external": false
+  },
+  {
+    "source": "EN/README.md",
+    "target": "LICENSE",
+    "external": false
+  },
+  {
+    "source": "EN/docs/reflections/REFLECTION_PROJECT.md",
+    "target": "REFLECTION_TRIANGLE_DIALOGUE_P_k.md",
+    "external": false
+  },
+  {
+    "source": "NL/ARCHITECTURE.md",
+    "target": "docs/ROADMAP_SUBMISSION.md",
+    "external": false
+  },
+  {
+    "source": "NL/ARCHITECTURE.md",
+    "target": "docs/roadmap.md",
+    "external": false
+  },
+  {
+    "source": "NL/README.md",
+    "target": "docs/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md",
+    "external": false
+  },
+  {
+    "source": "NL/README.md",
+    "target": "docs/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md",
+    "external": false
+  },
+  {
+    "source": "NL/README.md",
+    "target": "docs/WAT_WE_ONTDEKTEN.md",
+    "external": false
+  },
+  {
+    "source": "NL/README.md",
+    "target": "docs/claude-opus-isomorfie-redeneerpatroon.md",
+    "external": false
+  },
+  {
+    "source": "NL/README.md",
+    "target": "docs/ADVERSARIAL_AUDIT_REPORT.md",
+    "external": false
+  },
+  {
+    "source": "NL/README.md",
+    "target": "papers/paper_A.pdf",
+    "external": false
+  },
+  {
+    "source": "NL/README.md",
+    "target": "papers/paper_B.pdf",
+    "external": false
+  },
+  {
+    "source": "NL/README.md",
+    "target": "LICENSE",
+    "external": false
+  },
+  {
+    "source": "NL/docs/beschouwingen/BESCHOUWING_PROJECT.md",
+    "target": "BESCHOUWING_DRIEHOEKSDIALOOG_P_k.md",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "https://img.shields.io/badge/Licentie-MIT-yellow.svg",
+    "external": true
+  },
+  {
+    "source": "README-NL.md",
+    "target": "https://opensource.org/licenses/MIT",
+    "external": true
+  },
+  {
+    "source": "README-NL.md",
+    "target": "assets/convergence-pattern.png",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/NL/WAT_WE_ONTDEKTEN.md",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "assets/emergence-mechanisms.md",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/EN/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/NL/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "src/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "assets/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "ARCHITECTURE.md",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "https://oeis.org/A393794",
+    "external": true
+  },
+  {
+    "source": "README-NL.md",
+    "target": "https://oeis.org/A203648",
+    "external": true
+  },
+  {
+    "source": "README-NL.md",
+    "target": "https://oeis.org/A394222",
+    "external": true
+  },
+  {
+    "source": "README-NL.md",
+    "target": "https://oeis.org/A394223",
+    "external": true
+  },
+  {
+    "source": "README-NL.md",
+    "target": "https://oeis.org/A395933",
+    "external": true
+  },
+  {
+    "source": "README-NL.md",
+    "target": "https://oeis.org/A395029",
+    "external": true
+  },
+  {
+    "source": "README-NL.md",
+    "target": "cellular-automata/oeis/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "knot-theory/oeis/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/NL/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "assets/convergence-pattern.png",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "assets/emergence-mechanisms.md",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/NL/PV_METHODOLOGIE.md",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/NL/BEPERKINGEN.md",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "LICENSE",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "papers/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/EN/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "docs/NL/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "src/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "engines/",
+    "external": false
+  },
+  {
+    "source": "README-NL.md",
+    "target": "scripts/reproduce.py",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "https://img.shields.io/badge/License-MIT-yellow.svg",
+    "external": true
+  },
+  {
+    "source": "README.md",
+    "target": "https://opensource.org/licenses/MIT",
+    "external": true
+  },
+  {
+    "source": "README.md",
+    "target": "assets/convergence-pattern.png",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/EN/WHAT_WE_DISCOVERED.md",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "assets/emergence-mechanisms.md",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/EN/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/NL/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "src/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "assets/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "ARCHITECTURE.md",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "https://oeis.org/A393794",
+    "external": true
+  },
+  {
+    "source": "README.md",
+    "target": "https://oeis.org/A203648",
+    "external": true
+  },
+  {
+    "source": "README.md",
+    "target": "https://oeis.org/A394222",
+    "external": true
+  },
+  {
+    "source": "README.md",
+    "target": "https://oeis.org/A394223",
+    "external": true
+  },
+  {
+    "source": "README.md",
+    "target": "https://oeis.org/A395933",
+    "external": true
+  },
+  {
+    "source": "README.md",
+    "target": "https://oeis.org/A395029",
+    "external": true
+  },
+  {
+    "source": "README.md",
+    "target": "cellular-automata/oeis/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "knot-theory/oeis/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/EN/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "assets/convergence-pattern.png",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "assets/emergence-mechanisms.md",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/EN/PV_METHODOLOGY.md",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/EN/LIMITATIONS.md",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "LICENSE",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "papers/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/EN/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "docs/NL/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "src/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "engines/",
+    "external": false
+  },
+  {
+    "source": "README.md",
+    "target": "scripts/reproduce.py",
+    "external": false
+  },
+  {
+    "source": "docs/EN/observations_symbolic_dynamics_engine.md",
+    "target": "EVOLUTION_FROM_SCRIPTS_TO_REASONING.md",
+    "external": false
+  },
+  {
+    "source": "docs/NL/observaties_symbolic_dynamics_engine.md",
+    "target": "EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "REVIEW_PLAN.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "EN/",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "NL/",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "EN/DISCOVERY_ENGINES_DOCUMENTATION.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "EN/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "EN/FORMAL_VERIFICATION_REPORT.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "EN/LIMITATIONS.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "EN/PV_METHODOLOGY.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "EN/WHAT_WE_DISCOVERED.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "EN/observations_symbolic_dynamics_engine.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "NL/DISCOVERY_ENGINES_DOCUMENTATION.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "NL/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "NL/FORMAL_VERIFICATION_REPORT.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "NL/BEPERKINGEN.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "NL/PV_METHODOLOGIE.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "NL/WAT_WE_ONTDEKTEN.md",
+    "external": false
+  },
+  {
+    "source": "docs/README.md",
+    "target": "NL/observaties_symbolic_dynamics_engine.md",
+    "external": false
+  }
+]

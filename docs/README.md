@@ -2,6 +2,8 @@
 
 This project provides documentation in multiple languages.
 
+Research and documentation review: [phased execution plan](REVIEW_PLAN.md) (Dutch, November 18, 2026).
+
 ## Available Languages
 
 - **[English](EN/)** - Primary documentation
