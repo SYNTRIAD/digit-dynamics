@@ -13,15 +13,15 @@ Baseline: `99cc274024f080fc8df26adc52440ce199f21df9`. Branch: `review/2026-11-re
 | Phase | Status | Evidence |
 |---|---|---|
 | 0 Baseline | complete | baseline_manifest.json, baseline_links.json, archive/2026-11-18/baseline.zip |
-| 1 Claims and sources | in progress | claims.json and sources.json to follow |
-| 2 Semantics | pending | |
-| 3 Runtime | pending | |
-| 4 Mathematics | pending | |
-| 5 Experiments | pending | |
-| 6 Documentation | pending | |
-| 7 Manuscripts | pending | |
-| 8 Final checks | pending | |
+| 1 Claims and sources | complete | claims.json (51), sources.json, oeis.json, legacy_knowledge_inventory.json (83) |
+| 2 Semantics | complete | docs/semantics.md, revised Paper A |
+| 3 Runtime | complete | digit_dynamics package, 119 tests, independent reference checker |
+| 4 Mathematics | complete | revised proofs, refutations and open statuses in claim register |
+| 5 Experiments | complete | 35 exact results, 18 independent censuses, manifest |
+| 6 Documentation | complete | six core pages, index, READMEs, archive and compatibility redirects |
+| 7 Manuscripts | complete | two 4-page PDFs, two-pass builds, all eight rendered pages visually checked |
+| 8 Final checks | in progress | clean environment and complete visual review next |
 
 ## Resume
 
-Next: establish the claim register and sources, then implement explicit variable-width and fixed-width semantics with independent tests.
+Next: commit the substantive changes and validate the committed tree from a clean checkout/environment. Finalize review/validation.json, REPORT.md, PLAN.md and PROGRESS.md only after those checks pass.

@@ -1,0 +1,121 @@
+{
+  "sources": [
+    {
+      "id": "OEIS-A393794",
+      "url": "https://oeis.org/A393794",
+      "type": "primary_database",
+      "checked": "2026-11-18",
+      "access": "primary indexed page; direct access sometimes returns HTTP 403",
+      "finding": "Formula family and approved status; page conjectures uniqueness. The present review disproves uniqueness at length 9 and above. No OEIS edit was made."
+    },
+    {
+      "id": "OEIS-A001232",
+      "url": "https://oeis.org/A001232",
+      "type": "primary_database",
+      "checked": "2026-11-18",
+      "finding": "Reverse multiples by 9; includes nonprimitive concatenations such as 10891089 and references Young-graph literature."
+    },
+    {
+      "id": "OEIS-A099009",
+      "url": "https://oeis.org/A099009",
+      "type": "primary_database",
+      "checked": "2026-11-18",
+      "access": "primary indexed page; direct access restricted",
+      "finding": "Fixed points of the Kaprekar mapping across lengths, not specifically a six-digit-only sequence."
+    },
+    {
+      "id": "OEIS-A005188",
+      "url": "https://oeis.org/A005188",
+      "type": "primary_database",
+      "checked": "2026-11-18",
+      "access": "primary indexed page",
+      "finding": "Reference sequence for narcissistic numbers; the necessary 60-digit bound is not an existence result."
+    },
+    {
+      "id": "Sloane2014",
+      "authors": "N. J. A. Sloane",
+      "title": "2178 And All That",
+      "year": 2014,
+      "journal": "Fibonacci Quarterly",
+      "volume": "52",
+      "pages": "99-120",
+      "url": "https://arxiv.org/abs/1307.0453",
+      "type": "primary_research",
+      "checked": "2026-11-18",
+      "relevance": "Reverse multiples, Young graphs and counting methods predate this project. Generalized reverse-multiple identities are not presented as a new field."
+    },
+    {
+      "id": "Kendrick2015",
+      "authors": "L. H. Kendrick",
+      "title": "Young Graphs: 1089 et al.",
+      "year": 2015,
+      "journal": "Journal of Integer Sequences",
+      "volume": "18",
+      "article": "15.9.7",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/VOL18/Kendrick/ken1.html",
+      "type": "primary_research",
+      "checked": "2026-11-18",
+      "relevance": "Established structural theory for reverse multiples and 1089 graphs."
+    },
+    {
+      "id": "Kay2022",
+      "authors": "Anthony Kay and Katrina Downes-Ward",
+      "title": "Fixed Points and Cycles of the Kaprekar Transformation: 1. Odd Bases",
+      "year": 2022,
+      "journal": "Journal of Integer Sequences",
+      "volume": "25",
+      "article": "22.6.7",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/VOL25/Kay/kay5.html",
+      "type": "primary_research",
+      "checked": "2026-11-18",
+      "relevance": "Prior arbitrary-base Kaprekar cycle/fixed-point literature. Removes unsupported first-analysis and unexplored-field framing."
+    },
+    {
+      "id": "Dahl2026",
+      "authors": "Christoph D. Dahl",
+      "title": "Coarse-Grained Drift Fields and Attractor-Basin Entropy in Kaprekar’s Routine",
+      "year": 2026,
+      "journal": "Entropy",
+      "volume": "28",
+      "article": "92",
+      "doi": "10.3390/e28010092",
+      "url": "https://www.mdpi.com/1099-4300/28/1/92",
+      "type": "primary_research",
+      "checked": "2026-11-18",
+      "published": "2026-01-12",
+      "relevance": "Exhaustive fixed-width decimal Kaprekar basin and entropy analysis at lengths 3..6. Current paper B is a correction/reproduction note on compositions, with no claim to introduce basin entropy."
+    },
+    {
+      "id": "Chen2026",
+      "authors": "Evan Chen, Ken Ono, Richard E. Schwartz and Dinesh S. Thakur",
+      "title": "Four-digit Kaprekar dynamics in odd bases",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.20439",
+      "version": "v3, 2026-08-11",
+      "type": "primary_research",
+      "checked": "2026-11-18",
+      "relevance": "Current structural classification in odd bases with Lean/mathlib formalizations. This related work does not validate the arguments or code in the present repository."
+    },
+    {
+      "id": "AlphaProof2025",
+      "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+      "year": 2025,
+      "doi": "10.1038/s41586-025-09833-y",
+      "url": "https://www.nature.com/articles/s41586-025-09833-y",
+      "type": "primary_research",
+      "checked": "2026-11-18",
+      "access": "primary publication indexed in initial review; direct retry redirects to blocked identity service",
+      "relevance": "Illustrates the distinction between model-generated reasoning and checker-accepted formal proof. No such formal-proof run was performed for this repository."
+    },
+    {
+      "id": "AlphaEvolve2025",
+      "title": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms",
+      "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "year": 2025,
+      "type": "primary_system_report",
+      "checked": "2026-11-18",
+      "relevance": "Generator/evaluator separation is an established AI discovery pattern. This source does not benchmark the historical digit-dynamics workflow."
+    }
+  ],
+  "search_limitations": "Targeted source verification, not an exhaustive priority search. Unverified original Berger1992 and Winter2020 references were removed; their nonexistence is not asserted. Original Kaprekar/Trigg bibliographic details were not carried into the new bibliography."
+}

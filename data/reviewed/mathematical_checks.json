@@ -1,0 +1,142 @@
+{
+  "armstrong_necessary_bound": {
+    "10": 60,
+    "12": 78,
+    "16": 116,
+    "2": 2,
+    "3": 7,
+    "5": 20,
+    "8": 43
+  },
+  "family_checks": [
+    {
+      "base": 3,
+      "nonprimitive_lengths_checked": [
+        9,
+        13
+      ],
+      "primitive_lengths_checked": [
+        5,
+        20
+      ]
+    },
+    {
+      "base": 4,
+      "nonprimitive_lengths_checked": [
+        9,
+        13
+      ],
+      "primitive_lengths_checked": [
+        5,
+        20
+      ]
+    },
+    {
+      "base": 5,
+      "nonprimitive_lengths_checked": [
+        9,
+        13
+      ],
+      "primitive_lengths_checked": [
+        5,
+        20
+      ]
+    },
+    {
+      "base": 7,
+      "nonprimitive_lengths_checked": [
+        9,
+        13
+      ],
+      "primitive_lengths_checked": [
+        5,
+        20
+      ]
+    },
+    {
+      "base": 10,
+      "nonprimitive_lengths_checked": [
+        9,
+        13
+      ],
+      "primitive_lengths_checked": [
+        5,
+        20
+      ]
+    },
+    {
+      "base": 16,
+      "nonprimitive_lengths_checked": [
+        9,
+        13
+      ],
+      "primitive_lengths_checked": [
+        5,
+        20
+      ]
+    },
+    {
+      "base": 36,
+      "nonprimitive_lengths_checked": [
+        9,
+        13
+      ],
+      "primitive_lengths_checked": [
+        5,
+        20
+      ]
+    }
+  ],
+  "kaprekar_fixed_points": [
+    {
+      "base": 10,
+      "digit_length": 3,
+      "method": "complete_multiset_images",
+      "multisets_checked": 220,
+      "positive_fixed_points": [
+        495
+      ]
+    },
+    {
+      "base": 10,
+      "digit_length": 4,
+      "method": "complete_multiset_images",
+      "multisets_checked": 715,
+      "positive_fixed_points": [
+        6174
+      ]
+    },
+    {
+      "base": 10,
+      "digit_length": 5,
+      "method": "complete_multiset_images",
+      "multisets_checked": 2002,
+      "positive_fixed_points": []
+    },
+    {
+      "base": 10,
+      "digit_length": 6,
+      "method": "complete_multiset_images",
+      "multisets_checked": 5005,
+      "positive_fixed_points": [
+        549945,
+        631764
+      ]
+    },
+    {
+      "base": 10,
+      "digit_length": 7,
+      "method": "complete_multiset_images",
+      "multisets_checked": 11440,
+      "positive_fixed_points": []
+    }
+  ],
+  "proof_status": "finite checks of formulas; general proofs are in paper_A.tex",
+  "uniqueness_counterexample": {
+    "additional_fixed_point": 108910890,
+    "difference": 10891089,
+    "formula_term": 109999890,
+    "length": 9,
+    "reverse_difference": 98019801
+  }
+}

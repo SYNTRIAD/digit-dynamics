@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digit-dynamics"
+version = "3.0.0"
+description = "Explicit digit maps and reproducible finite-domain dynamics"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Remco Havenaar"}]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==9.0.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["digit_dynamics*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+

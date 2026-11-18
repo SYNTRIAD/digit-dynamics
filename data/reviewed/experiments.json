@@ -1,0 +1,2624 @@
+[
+  {
+    "attractors": [
+      {
+        "count": 81,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 819,
+        "cycle": [
+          99099
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.43646981706410287,
+    "classified": 900,
+    "complete": true,
+    "domain": {
+      "digit_length": 3,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100,
+      "upper_exclusive": 1000
+    },
+    "dominant_basin_fraction": 0.91,
+    "fixed_points_in_domain": [],
+    "id": "dp4_then_trick_k3",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900,
+    "schema_version": "3.0",
+    "sha256": "36e8e877d4079e5f02ab6b9505210ef0b10b1833456b97dfc498bf5195a61576",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 546,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8454,
+        "cycle": [
+          99099
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.33008567194433697,
+    "classified": 9000,
+    "complete": true,
+    "domain": {
+      "digit_length": 4,
+      "exclude_repdigits": false,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000
+    },
+    "dominant_basin_fraction": 0.9393333333333334,
+    "fixed_points_in_domain": [],
+    "id": "dp4_then_trick_k4",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 9000,
+    "schema_version": "3.0",
+    "sha256": "6fe9af7bcc8e96d22020f58ee55e0f6904c969dd56a8c2cd76b733a886188497",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 4313,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 85687,
+        "cycle": [
+          99099
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.2775042674501303,
+    "classified": 90000,
+    "complete": true,
+    "domain": {
+      "digit_length": 5,
+      "exclude_repdigits": false,
+      "lower_inclusive": 10000,
+      "upper_exclusive": 100000
+    },
+    "dominant_basin_fraction": 0.9520777777777778,
+    "fixed_points_in_domain": [
+      99099
+    ],
+    "id": "dp4_then_trick_k5",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 90000,
+    "schema_version": "3.0",
+    "sha256": "0204d8579e59f5aa162397872f89f1d490fae138e4b2138f9157021bd221e9eb",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 33928,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 866072,
+        "cycle": [
+          99099
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.23163513601402097,
+    "classified": 900000,
+    "complete": true,
+    "domain": {
+      "digit_length": 6,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100000,
+      "upper_exclusive": 1000000
+    },
+    "dominant_basin_fraction": 0.9623022222222222,
+    "fixed_points_in_domain": [],
+    "id": "dp4_then_trick_k6",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900000,
+    "schema_version": "3.0",
+    "sha256": "aee58f64142b2ac0e0cfdf59d654ef8cdb0f1abf764ca2ae3f12942605f0a25d",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 301261,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8698739,
+        "cycle": [
+          99099
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.21152251855175402,
+    "classified": 9000000,
+    "complete": true,
+    "domain": {
+      "digit_length": 7,
+      "exclude_repdigits": false,
+      "lower_inclusive": 1000000,
+      "upper_exclusive": 10000000
+    },
+    "dominant_basin_fraction": 0.9665265555555556,
+    "fixed_points_in_domain": [],
+    "id": "dp4_then_trick_k7",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 9000000,
+    "schema_version": "3.0",
+    "sha256": "4bc6a44fac2331a99385cd26ff7863eed840ab9cbd50682fe996c9a51c6bbfa7",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 90,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 810,
+        "cycle": [
+          26244
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.4689955935892812,
+    "classified": 900,
+    "complete": true,
+    "domain": {
+      "digit_length": 3,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100,
+      "upper_exclusive": 1000
+    },
+    "dominant_basin_fraction": 0.9,
+    "fixed_points_in_domain": [],
+    "id": "trick_then_dp4_k3",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900,
+    "schema_version": "3.0",
+    "sha256": "2d7bb6ee3ecc7c7c2cb2b286169807ec8ee01dcdee22ef468023310a96b83dcf",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 460,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8540,
+        "cycle": [
+          26244
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.2910982582231244,
+    "classified": 9000,
+    "complete": true,
+    "domain": {
+      "digit_length": 4,
+      "exclude_repdigits": false,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000
+    },
+    "dominant_basin_fraction": 0.9488888888888889,
+    "fixed_points_in_domain": [],
+    "id": "trick_then_dp4_k4",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 9000,
+    "schema_version": "3.0",
+    "sha256": "89ce67934e717b01bcd9a8c6a656d9931dce0cc4cdb71794840ae67c1950ebab",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 900,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 89100,
+        "cycle": [
+          26244
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.08079313589591118,
+    "classified": 90000,
+    "complete": true,
+    "domain": {
+      "digit_length": 5,
+      "exclude_repdigits": false,
+      "lower_inclusive": 10000,
+      "upper_exclusive": 100000
+    },
+    "dominant_basin_fraction": 0.99,
+    "fixed_points_in_domain": [
+      26244
+    ],
+    "id": "trick_then_dp4_k5",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 90000,
+    "schema_version": "3.0",
+    "sha256": "c7d14334029c8d7c5e4bc86df81182e07e94d426c0ce39b5c7c2d1b638b37ca5",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 3739,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 896261,
+        "cycle": [
+          26244
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.038847473849305314,
+    "classified": 900000,
+    "complete": true,
+    "domain": {
+      "digit_length": 6,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100000,
+      "upper_exclusive": 1000000
+    },
+    "dominant_basin_fraction": 0.9958455555555555,
+    "fixed_points_in_domain": [],
+    "id": "trick_then_dp4_k6",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900000,
+    "schema_version": "3.0",
+    "sha256": "40d6456f815bbac25c28155f3fa029cb5e324dea8865ad566df14b22cc280393",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 26170,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8973830,
+        "cycle": [
+          26244
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.028689481139695966,
+    "classified": 9000000,
+    "complete": true,
+    "domain": {
+      "digit_length": 7,
+      "exclude_repdigits": false,
+      "lower_inclusive": 1000000,
+      "upper_exclusive": 10000000
+    },
+    "dominant_basin_fraction": 0.9970922222222223,
+    "fixed_points_in_domain": [],
+    "id": "trick_then_dp4_k7",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 9000000,
+    "schema_version": "3.0",
+    "sha256": "5ff87a4e2b9ae8b872fbc0991859d999b1202131809090256745c6e7e232b7e6",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 90,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 810,
+        "cycle": [
+          10890
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.4689955935892812,
+    "classified": 900,
+    "complete": true,
+    "domain": {
+      "digit_length": 3,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100,
+      "upper_exclusive": 1000
+    },
+    "dominant_basin_fraction": 0.9,
+    "fixed_points_in_domain": [],
+    "id": "composition_g_after_f_k3",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4",
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900,
+    "schema_version": "3.0",
+    "sha256": "0ee62dc8436fa97c80ffcb868ae301456db310a9604a567f59401c51f3fbf7a4",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 584,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8416,
+        "cycle": [
+          10890
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.3465537576299609,
+    "classified": 9000,
+    "complete": true,
+    "domain": {
+      "digit_length": 4,
+      "exclude_repdigits": false,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000
+    },
+    "dominant_basin_fraction": 0.9351111111111111,
+    "fixed_points_in_domain": [],
+    "id": "composition_g_after_f_k4",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4",
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 9000,
+    "schema_version": "3.0",
+    "sha256": "8a8ae01c41c5b7a404dbe9b0a040b875db4971e61bc04e55ff1238b510b63514",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 12160,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 77840,
+        "cycle": [
+          10890
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.5712906328017802,
+    "classified": 90000,
+    "complete": true,
+    "domain": {
+      "digit_length": 5,
+      "exclude_repdigits": false,
+      "lower_inclusive": 10000,
+      "upper_exclusive": 100000
+    },
+    "dominant_basin_fraction": 0.8648888888888889,
+    "fixed_points_in_domain": [
+      10890
+    ],
+    "id": "composition_g_after_f_k5",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4",
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 90000,
+    "schema_version": "3.0",
+    "sha256": "4ce869b2fffa69751f0fc68e2f75db07ff9e9b6c466b7e82e9d7f1a472044fd3",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 373400,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 526600,
+        "cycle": [
+          10890
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.9789963919831544,
+    "classified": 900000,
+    "complete": true,
+    "domain": {
+      "digit_length": 6,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100000,
+      "upper_exclusive": 1000000
+    },
+    "dominant_basin_fraction": 0.5851111111111111,
+    "fixed_points_in_domain": [],
+    "id": "composition_g_after_f_k6",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "truc_1089",
+        "digit_pow4",
+        "digit_pow4",
+        "truc_1089"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900000,
+    "schema_version": "3.0",
+    "sha256": "a3508a8e9f6014b84207dcad654184ca38b84e881fe4fee984b4dd44f044eb97",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 60,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 840,
+        "cycle": [
+          594
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.35335933502142136,
+    "classified": 900,
+    "complete": true,
+    "domain": {
+      "digit_length": 3,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100,
+      "upper_exclusive": 1000
+    },
+    "dominant_basin_fraction": 0.9333333333333333,
+    "fixed_points_in_domain": [
+      594
+    ],
+    "id": "kap_then_swap_k3",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step",
+        "swap_ends"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900,
+    "schema_version": "3.0",
+    "sha256": "06e8dea80b53226b6e33b9752eb13e3e3feb3f7da0736274c47aa826c38d57e5",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 77,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8923,
+        "cycle": [
+          4176
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.07105755564213133,
+    "classified": 9000,
+    "complete": true,
+    "domain": {
+      "digit_length": 4,
+      "exclude_repdigits": false,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000
+    },
+    "dominant_basin_fraction": 0.9914444444444445,
+    "fixed_points_in_domain": [
+      4176
+    ],
+    "id": "kap_then_swap_k4",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step",
+        "swap_ends"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 9000,
+    "schema_version": "3.0",
+    "sha256": "f0a1edc39ae9ac7041b3d3b5df76a7652e57f5bb0cf4c2041b90456e4576b7a7",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 94,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 43770,
+        "cycle": [
+          22968,
+          35937,
+          43956,
+          41976
+        ],
+        "period": 4
+      },
+      {
+        "count": 43134,
+        "cycle": [
+          23958,
+          34947,
+          42966,
+          31977
+        ],
+        "period": 4
+      },
+      {
+        "count": 3002,
+        "cycle": [
+          49995,
+          53955
+        ],
+        "period": 2
+      }
+    ],
+    "basin_entropy_bits": 1.1883110047550727,
+    "classified": 90000,
+    "complete": true,
+    "domain": {
+      "digit_length": 5,
+      "exclude_repdigits": false,
+      "lower_inclusive": 10000,
+      "upper_exclusive": 100000
+    },
+    "dominant_basin_fraction": 0.48633333333333334,
+    "fixed_points_in_domain": [],
+    "id": "kap_then_swap_k5",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step",
+        "swap_ends"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 4,
+    "num_inputs": 90000,
+    "schema_version": "3.0",
+    "sha256": "828f63e1ea0b37205ed1e8aee3bf97955791c578c6bc4412f0694cc8a1cabcef",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 111,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 841894,
+        "cycle": [
+          240858,
+          260838,
+          262638,
+          442656,
+          620874,
+          251748,
+          350847
+        ],
+        "period": 7
+      },
+      {
+        "count": 56180,
+        "cycle": [
+          431766
+        ],
+        "period": 1
+      },
+      {
+        "count": 1815,
+        "cycle": [
+          549945
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.3595293213927496,
+    "classified": 900000,
+    "complete": true,
+    "domain": {
+      "digit_length": 6,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100000,
+      "upper_exclusive": 1000000
+    },
+    "dominant_basin_fraction": 0.9354377777777778,
+    "fixed_points_in_domain": [
+      431766,
+      549945
+    ],
+    "id": "kap_then_swap_k6",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step",
+        "swap_ends"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 4,
+    "num_inputs": 900000,
+    "schema_version": "3.0",
+    "sha256": "09e61ca0fc448901ad714a898700ecf031572c80c7ee6907d5f9f3094980e836",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 60,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 840,
+        "cycle": [
+          99962001
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.35335933502142136,
+    "classified": 900,
+    "complete": true,
+    "domain": {
+      "digit_length": 3,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100,
+      "upper_exclusive": 1000
+    },
+    "dominant_basin_fraction": 0.9333333333333333,
+    "fixed_points_in_domain": [],
+    "id": "kap_sort_trick_kap_k3",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step",
+        "sort_asc",
+        "truc_1089",
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900,
+    "schema_version": "3.0",
+    "sha256": "e6ba1359adf8c89a12ff389800d1b2685869f2f0704395597e755a2f678d00a6",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 77,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8923,
+        "cycle": [
+          99962001
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.07105755564213133,
+    "classified": 9000,
+    "complete": true,
+    "domain": {
+      "digit_length": 4,
+      "exclude_repdigits": false,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000
+    },
+    "dominant_basin_fraction": 0.9914444444444445,
+    "fixed_points_in_domain": [],
+    "id": "kap_sort_trick_kap_k4",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step",
+        "sort_asc",
+        "truc_1089",
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 9000,
+    "schema_version": "3.0",
+    "sha256": "195067c0f24410ea44475e47441c03e2a87947a369da20953134e1e06565c11e",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 94,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 89906,
+        "cycle": [
+          99962001
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.011849211673707592,
+    "classified": 90000,
+    "complete": true,
+    "domain": {
+      "digit_length": 5,
+      "exclude_repdigits": false,
+      "lower_inclusive": 10000,
+      "upper_exclusive": 100000
+    },
+    "dominant_basin_fraction": 0.9989555555555556,
+    "fixed_points_in_domain": [],
+    "id": "kap_sort_trick_kap_k5",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step",
+        "sort_asc",
+        "truc_1089",
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 90000,
+    "schema_version": "3.0",
+    "sha256": "68029fe3626e14204a71163cae39aa2209a87fdb7f9eeb5d4bdc4c132bb11f8b",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 111,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 899889,
+        "cycle": [
+          99962001
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.001779423200603193,
+    "classified": 900000,
+    "complete": true,
+    "domain": {
+      "digit_length": 6,
+      "exclude_repdigits": false,
+      "lower_inclusive": 100000,
+      "upper_exclusive": 1000000
+    },
+    "dominant_basin_fraction": 0.9998766666666666,
+    "fixed_points_in_domain": [],
+    "id": "kap_sort_trick_kap_k6",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step",
+        "sort_asc",
+        "truc_1089",
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 900000,
+    "schema_version": "3.0",
+    "sha256": "2ce695420dfabd2ef4aa4b47af43d57d956e37415051159a8806cbfe7e84fae8",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 51,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 840,
+        "cycle": [
+          495
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.3163860802423605,
+    "classified": 891,
+    "complete": true,
+    "domain": {
+      "digit_length": 3,
+      "exclude_repdigits": true,
+      "lower_inclusive": 100,
+      "upper_exclusive": 1000
+    },
+    "dominant_basin_fraction": 0.9427609427609428,
+    "fixed_points_in_domain": [
+      495
+    ],
+    "id": "kaprekar_variable_k3",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 891,
+    "schema_version": "3.0",
+    "sha256": "f306b947e98dc9d1f2030ef3a57f45273db594ac1a43addffe90fe0df401699b",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 891,
+        "cycle": [
+          495
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": -0.0,
+    "classified": 891,
+    "complete": true,
+    "domain": {
+      "digit_length": 3,
+      "exclude_repdigits": true,
+      "lower_inclusive": 100,
+      "upper_exclusive": 1000
+    },
+    "dominant_basin_fraction": 1.0,
+    "fixed_points_in_domain": [
+      495
+    ],
+    "id": "kaprekar_fixed_k3",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": 3,
+      "width_policy": "reject_escape"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 1,
+    "num_inputs": 891,
+    "schema_version": "3.0",
+    "sha256": "d0ce2c40d0dc2268fd2fdb64822fe8aee7981c00d99d77f4eab8acc26321fdac",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 68,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8923,
+        "cycle": [
+          6174
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.06416571533283674,
+    "classified": 8991,
+    "complete": true,
+    "domain": {
+      "digit_length": 4,
+      "exclude_repdigits": true,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000
+    },
+    "dominant_basin_fraction": 0.9924368813257702,
+    "fixed_points_in_domain": [
+      6174
+    ],
+    "id": "kaprekar_variable_k4",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 8991,
+    "schema_version": "3.0",
+    "sha256": "31b0c107a4f01ef1b3a2b0db722a44639d59745e62f7c2b2e6bf1a933f0f2bd8",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 8991,
+        "cycle": [
+          6174
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": -0.0,
+    "classified": 8991,
+    "complete": true,
+    "domain": {
+      "digit_length": 4,
+      "exclude_repdigits": true,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000
+    },
+    "dominant_basin_fraction": 1.0,
+    "fixed_points_in_domain": [
+      6174
+    ],
+    "id": "kaprekar_fixed_k4",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": 4,
+      "width_policy": "reject_escape"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 1,
+    "num_inputs": 8991,
+    "schema_version": "3.0",
+    "sha256": "2f3835094daab253530c623686b035752a1294b0d026d0033faaf6106aca7e6b",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 85,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 3002,
+        "cycle": [
+          53955,
+          59994
+        ],
+        "period": 2
+      },
+      {
+        "count": 43770,
+        "cycle": [
+          61974,
+          82962,
+          75933,
+          63954
+        ],
+        "period": 4
+      },
+      {
+        "count": 43134,
+        "cycle": [
+          62964,
+          71973,
+          83952,
+          74943
+        ],
+        "period": 4
+      }
+    ],
+    "basin_entropy_bits": 1.1874323122076655,
+    "classified": 89991,
+    "complete": true,
+    "domain": {
+      "digit_length": 5,
+      "exclude_repdigits": true,
+      "lower_inclusive": 10000,
+      "upper_exclusive": 100000
+    },
+    "dominant_basin_fraction": 0.4863819715304864,
+    "fixed_points_in_domain": [],
+    "id": "kaprekar_variable_k5",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 4,
+    "num_inputs": 89991,
+    "schema_version": "3.0",
+    "sha256": "8aec58241492f1e73f345fa93d180d30dd212dc47c0598cee3324df0656c2170",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 3002,
+        "cycle": [
+          53955,
+          59994
+        ],
+        "period": 2
+      },
+      {
+        "count": 43770,
+        "cycle": [
+          61974,
+          82962,
+          75933,
+          63954
+        ],
+        "period": 4
+      },
+      {
+        "count": 43219,
+        "cycle": [
+          62964,
+          71973,
+          83952,
+          74943
+        ],
+        "period": 4
+      }
+    ],
+    "basin_entropy_bits": 1.1775795789697021,
+    "classified": 89991,
+    "complete": true,
+    "domain": {
+      "digit_length": 5,
+      "exclude_repdigits": true,
+      "lower_inclusive": 10000,
+      "upper_exclusive": 100000
+    },
+    "dominant_basin_fraction": 0.4863819715304864,
+    "fixed_points_in_domain": [],
+    "id": "kaprekar_fixed_k5",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": 5,
+      "width_policy": "reject_escape"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 3,
+    "num_inputs": 89991,
+    "schema_version": "3.0",
+    "sha256": "6cfb288c255834372df31cc596ad298a6fe221552afd440e82c15ea372e90281",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 102,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 841894,
+        "cycle": [
+          420876,
+          851742,
+          750843,
+          840852,
+          860832,
+          862632,
+          642654
+        ],
+        "period": 7
+      },
+      {
+        "count": 1815,
+        "cycle": [
+          549945
+        ],
+        "period": 1
+      },
+      {
+        "count": 56180,
+        "cycle": [
+          631764
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.3594024626357698,
+    "classified": 899991,
+    "complete": true,
+    "domain": {
+      "digit_length": 6,
+      "exclude_repdigits": true,
+      "lower_inclusive": 100000,
+      "upper_exclusive": 1000000
+    },
+    "dominant_basin_fraction": 0.9354471322491003,
+    "fixed_points_in_domain": [
+      549945,
+      631764
+    ],
+    "id": "kaprekar_variable_k6",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 4,
+    "num_inputs": 899991,
+    "schema_version": "3.0",
+    "sha256": "c3a496be2df2f23ffc9ff9524cfd6bde48894642969455f5b3487ac8b42da9c8",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 841996,
+        "cycle": [
+          420876,
+          851742,
+          750843,
+          840852,
+          860832,
+          862632,
+          642654
+        ],
+        "period": 7
+      },
+      {
+        "count": 1815,
+        "cycle": [
+          549945
+        ],
+        "period": 1
+      },
+      {
+        "count": 56180,
+        "cycle": [
+          631764
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 0.3577643674894645,
+    "classified": 899991,
+    "complete": true,
+    "domain": {
+      "digit_length": 6,
+      "exclude_repdigits": true,
+      "lower_inclusive": 100000,
+      "upper_exclusive": 1000000
+    },
+    "dominant_basin_fraction": 0.9355604667157783,
+    "fixed_points_in_domain": [
+      549945,
+      631764
+    ],
+    "id": "kaprekar_fixed_k6",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": 6,
+      "width_policy": "reject_escape"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 3,
+    "num_inputs": 899991,
+    "schema_version": "3.0",
+    "sha256": "0491d46ec1514ea84ed04bbce92295312ae2ee1df04bcb349908cbdd249f9861",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 119,
+        "cycle": [
+          0
+        ],
+        "period": 1
+      },
+      {
+        "count": 8999872,
+        "cycle": [
+          7509843,
+          9529641,
+          8719722,
+          8649432,
+          7519743,
+          8429652,
+          7619733,
+          8439552
+        ],
+        "period": 8
+      }
+    ],
+    "basin_entropy_bits": 0.00023336399161573575,
+    "classified": 8999991,
+    "complete": true,
+    "domain": {
+      "digit_length": 7,
+      "exclude_repdigits": true,
+      "lower_inclusive": 1000000,
+      "upper_exclusive": 10000000
+    },
+    "dominant_basin_fraction": 0.9999867777645556,
+    "fixed_points_in_domain": [],
+    "id": "kaprekar_variable_k7",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 2,
+    "num_inputs": 8999991,
+    "schema_version": "3.0",
+    "sha256": "52fb9edb3165b60dd2e36c02ff0e9a350ea7653a5527be10b2bcf585f7047271",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 8999991,
+        "cycle": [
+          7509843,
+          9529641,
+          8719722,
+          8649432,
+          7519743,
+          8429652,
+          7619733,
+          8439552
+        ],
+        "period": 8
+      }
+    ],
+    "basin_entropy_bits": -0.0,
+    "classified": 8999991,
+    "complete": true,
+    "domain": {
+      "digit_length": 7,
+      "exclude_repdigits": true,
+      "lower_inclusive": 1000000,
+      "upper_exclusive": 10000000
+    },
+    "dominant_basin_fraction": 1.0,
+    "fixed_points_in_domain": [],
+    "id": "kaprekar_fixed_k7",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": 7,
+      "width_policy": "reject_escape"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "exact_first_step_partition",
+    "num_attractors": 1,
+    "num_inputs": 8999991,
+    "schema_version": "3.0",
+    "sha256": "b701e37f24dca8ba985b2689f6ab933e920dc923d348abc06e83522f34f8756c",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 1,
+        "cycle": [
+          1
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          2
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          3
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          4
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          5
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          6
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          7
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          8
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          9
+        ],
+        "period": 1
+      },
+      {
+        "count": 1,
+        "cycle": [
+          11
+        ],
+        "period": 1
+      },
+      {
+        "count": 2,
+        "cycle": [
+          12,
+          21
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          13,
+          31
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          14,
+          41
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          15,
+          51
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          16,
+          61
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          17,
+          71
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          18,
+          81
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          19,
+          91
+        ],
+        "period": 2
+      },
+      {
+        "count": 1,
+        "cycle": [
+          22
+        ],
+        "period": 1
+      },
+      {
+        "count": 2,
+        "cycle": [
+          23,
+          32
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          24,
+          42
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          25,
+          52
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          26,
+          62
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          27,
+          72
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          28,
+          82
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          29,
+          92
+        ],
+        "period": 2
+      },
+      {
+        "count": 1,
+        "cycle": [
+          33
+        ],
+        "period": 1
+      },
+      {
+        "count": 2,
+        "cycle": [
+          34,
+          43
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          35,
+          53
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          36,
+          63
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          37,
+          73
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          38,
+          83
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          39,
+          93
+        ],
+        "period": 2
+      },
+      {
+        "count": 1,
+        "cycle": [
+          44
+        ],
+        "period": 1
+      },
+      {
+        "count": 2,
+        "cycle": [
+          45,
+          54
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          46,
+          64
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          47,
+          74
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          48,
+          84
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          49,
+          94
+        ],
+        "period": 2
+      },
+      {
+        "count": 1,
+        "cycle": [
+          55
+        ],
+        "period": 1
+      },
+      {
+        "count": 2,
+        "cycle": [
+          56,
+          65
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          57,
+          75
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          58,
+          85
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          59,
+          95
+        ],
+        "period": 2
+      },
+      {
+        "count": 1,
+        "cycle": [
+          66
+        ],
+        "period": 1
+      },
+      {
+        "count": 2,
+        "cycle": [
+          67,
+          76
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          68,
+          86
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          69,
+          96
+        ],
+        "period": 2
+      },
+      {
+        "count": 1,
+        "cycle": [
+          77
+        ],
+        "period": 1
+      },
+      {
+        "count": 2,
+        "cycle": [
+          78,
+          87
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          79,
+          97
+        ],
+        "period": 2
+      },
+      {
+        "count": 1,
+        "cycle": [
+          88
+        ],
+        "period": 1
+      },
+      {
+        "count": 2,
+        "cycle": [
+          89,
+          98
+        ],
+        "period": 2
+      },
+      {
+        "count": 1,
+        "cycle": [
+          99
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 5.6918530963296705,
+    "classified": 90,
+    "complete": true,
+    "domain": {
+      "lower_inclusive": 10,
+      "upper_exclusive": 100
+    },
+    "dominant_basin_fraction": 0.022222222222222223,
+    "fixed_points_in_domain": [
+      11,
+      22,
+      33,
+      44,
+      55,
+      66,
+      77,
+      88,
+      99
+    ],
+    "id": "reverse_two_digits",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "reverse"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "direct_enumeration",
+    "num_attractors": 54,
+    "num_inputs": 90,
+    "schema_version": "3.0",
+    "sha256": "54d4e97a496fdd01fe6441c314755a86af7c2d3a52aab48ddc55d5e938b8a266",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 2,
+        "cycle": [
+          0,
+          9
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          1,
+          8
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          2,
+          7
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          3,
+          6
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          4,
+          5
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          10,
+          89
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          11,
+          88
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          12,
+          87
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          13,
+          86
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          14,
+          85
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          15,
+          84
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          16,
+          83
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          17,
+          82
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          18,
+          81
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          19,
+          80
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          20,
+          79
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          21,
+          78
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          22,
+          77
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          23,
+          76
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          24,
+          75
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          25,
+          74
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          26,
+          73
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          27,
+          72
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          28,
+          71
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          29,
+          70
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          30,
+          69
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          31,
+          68
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          32,
+          67
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          33,
+          66
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          34,
+          65
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          35,
+          64
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          36,
+          63
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          37,
+          62
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          38,
+          61
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          39,
+          60
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          40,
+          59
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          41,
+          58
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          42,
+          57
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          43,
+          56
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          44,
+          55
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          45,
+          54
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          46,
+          53
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          47,
+          52
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          48,
+          51
+        ],
+        "period": 2
+      },
+      {
+        "count": 2,
+        "cycle": [
+          49,
+          50
+        ],
+        "period": 2
+      }
+    ],
+    "basin_entropy_bits": 5.491853096329673,
+    "classified": 90,
+    "complete": true,
+    "domain": {
+      "lower_inclusive": 10,
+      "upper_exclusive": 100
+    },
+    "dominant_basin_fraction": 0.022222222222222223,
+    "fixed_points_in_domain": [],
+    "id": "complement_two_digits",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "complement"
+      ],
+      "width": null,
+      "width_policy": "variable"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "direct_enumeration",
+    "num_attractors": 45,
+    "num_inputs": 90,
+    "schema_version": "3.0",
+    "sha256": "b2cc5c43e1abcc6e4fb7bf3228e00ac1b1c5cb53854a39f5fbb11e2d00eaa55c",
+    "unresolved": {}
+  },
+  {
+    "attractors": [
+      {
+        "count": 10,
+        "cycle": [
+          10
+        ],
+        "period": 1
+      },
+      {
+        "count": 10,
+        "cycle": [
+          20
+        ],
+        "period": 1
+      },
+      {
+        "count": 10,
+        "cycle": [
+          30
+        ],
+        "period": 1
+      },
+      {
+        "count": 10,
+        "cycle": [
+          40
+        ],
+        "period": 1
+      },
+      {
+        "count": 10,
+        "cycle": [
+          50
+        ],
+        "period": 1
+      },
+      {
+        "count": 10,
+        "cycle": [
+          60
+        ],
+        "period": 1
+      },
+      {
+        "count": 10,
+        "cycle": [
+          70
+        ],
+        "period": 1
+      },
+      {
+        "count": 10,
+        "cycle": [
+          80
+        ],
+        "period": 1
+      },
+      {
+        "count": 10,
+        "cycle": [
+          90
+        ],
+        "period": 1
+      }
+    ],
+    "basin_entropy_bits": 3.169925001442312,
+    "classified": 90,
+    "complete": true,
+    "domain": {
+      "lower_inclusive": 10,
+      "upper_exclusive": 100
+    },
+    "dominant_basin_fraction": 0.1111111111111111,
+    "fixed_points_in_domain": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90
+    ],
+    "id": "projection_two_digits",
+    "map": {
+      "base": 10,
+      "semantics_version": "3.0",
+      "steps": [
+        "digit_sum",
+        "reverse"
+      ],
+      "width": 2,
+      "width_policy": "reject_escape"
+    },
+    "max_steps": 200,
+    "max_value": null,
+    "mode": "direct_enumeration",
+    "num_attractors": 9,
+    "num_inputs": 90,
+    "schema_version": "3.0",
+    "sha256": "87aba2db0a9642a2a49584168cde344e2fca90ca4694580fdc86ee4a842abc6c",
+    "unresolved": {}
+  }
+]
