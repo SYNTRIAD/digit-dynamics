@@ -2,7 +2,7 @@
 
 Review date: 18 November 2026. Baseline: `99cc274024f080fc8df26adc52440ce199f21df9`. Branch: `review/2026-11-reassessment`.
 
-Status: final clean-environment and visual checks in progress.
+Status: all nine execution phases completed and validated.
 
 ## Outcome and scope
 
@@ -15,7 +15,7 @@ This is a substantive scientific correction, not a typographical refresh. The fo
 - Paper A proves the formula family `b*(b+1)*(b**(k-3)-1)` for `b>=3`, `k>=5`, by lifting reverse multiples. It also gives width-dependent reverse-complement counts, the fixed-width digit-sum/reversal result and corrected elementary supporting statements.
 - Nonprimitive reverse multiples provide additional trick fixed points at every length from nine onward. In decimal, `108910890` is an additional fixed point beside the formula term `109999890`. This was not identified in the initial diagnosis. The revised proof gives an infinite counterexample construction.
 - The full unpadded trick fixed-point set is not classified here. The formula entry is treated as a subfamily. No OEIS mutation was made.
-- The first two historical large-domain fixed-point basin counts are reproduced: 9,658,952 and 9,967,731 out of 9,999,000 starts. The earlier criticism concerned their hash/evidence correspondence and theoretical interpretation; it does not imply those two counts were wrong.
+- All four historical target fixed-point counts are reproduced. The first two large-domain counts are 9,658,952 and 9,967,731 out of 9,999,000 starts; the other targets have counts 8,923 and 998,718 out of 999,000. A separate comparison record distinguishes those target basins from the largest cycle basin. The earlier criticism concerned their hash/evidence correspondence and theoretical interpretation; it does not imply those two counts were wrong.
 - The natural-width Kaprekar/swap pooled census has eight cycle attractors, with a dominant seven-cycle basin of 841,894 out of 999,000. The earlier endpoint histogram split phases and reported 21 attractors.
 - A closed three-state counterexample satisfies the literal composition-lemma hypotheses and refutes its conclusion. Independently enumerated digit pipelines give a second counterexample.
 
@@ -61,7 +61,13 @@ The six named OEIS contributions have separate scope and attribution records. A3
 
 ## Final checks
 
-The working-tree checks pass: 119 tests, 18 independent direct censuses, 35 exact result records, archive and source/result hash integrity, and all local Markdown links. Both manuscripts compile twice without unresolved references or overfull boxes; all eight rendered pages have been visually inspected. Source, table and PDF hashes bind that inspection to the distributed files. Fresh-checkout installation/reproduction validation is the remaining gate; its record will be stored in `review/validation.json`.
+The committed scientific tree was tested from a clean detached checkout in a newly created Python 3.11 environment. All seven command groups passed: installation, 119 current tests, exact reproduction, independent reference enumeration, repository integrity/link checks, manuscript rebuilds and the separate cellular-automata quick checker.
+
+All generated exact data files, four LaTeX tables and the source-bound manifest match the distributed files byte for byte. The independent reference evidence is also byte-identical. The archive's 243 file hashes, all 35 experiment records, claim labels and the local Markdown links pass their checks.
+
+Both manuscripts are four pages. They compile twice with no unresolved citations/references or overfull boxes. All eight Poppler-rendered pages were inspected for clipping, overlap, missing glyphs and readability. Source/table/PDF hashes identify the reviewed artifacts; metadata lists Remco Havenaar as sole author. No co-author commit trailers are present.
+
+The machine-readable record is [validation.json](validation.json), with its exact source commit, commands, environment, evidence hashes and outcomes. Conventional arguments have not been promoted to external or proof-assistant certification.
 
 ## Remaining limits
 
@@ -72,3 +78,7 @@ The working-tree checks pass: 119 tests, 18 independent direct censuses, 35 exac
 - Finite basin profiles do not establish asymptotic universality or a generic composition law.
 - Targeted source verification does not settle mathematical priority.
 - Compatibility for historical scientific reading is preserved through the archive and redirects; the prototype programming API is intentionally superseded by version 3.
+
+## Documentation reduction
+
+The original three documentation trees contained 64 Markdown files and approximately 113,693 words. The current `docs/` reading route contains 22 files including compatibility redirects and approximately 4,060 words, a reduction of 96.4%. The operational plan and review dossier are counted separately. The current English README is 498 words.

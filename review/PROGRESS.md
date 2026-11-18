@@ -20,8 +20,20 @@ Baseline: `99cc274024f080fc8df26adc52440ce199f21df9`. Branch: `review/2026-11-re
 | 5 Experiments | complete | 35 exact results, 18 independent censuses, manifest |
 | 6 Documentation | complete | six core pages, index, READMEs, archive and compatibility redirects |
 | 7 Manuscripts | complete | two 4-page PDFs, two-pass builds, all eight rendered pages visually checked |
-| 8 Final checks | in progress | clean environment and complete visual review next |
+| 8 Final checks | complete | validation.json: clean install, 119 tests, exact byte reproduction, independent evidence, builds and links |
 
-## Resume
+## Completion
 
-Next: commit the substantive changes and validate the committed tree from a clean checkout/environment. Finalize review/validation.json, REPORT.md, PLAN.md and PROGRESS.md only after those checks pass.
+All phases are complete. The scientific source tree at `2066ac41678557a863ae5f7f69f2af0a1d070072` was validated from a clean detached worktree in an isolated Python environment. The final local commit adds only completion status and review metadata. See REPORT.md and validation.json.
+
+## Executed checks
+
+- Editable installation via requirements.txt in the clean environment.
+- Current suite: 119 passing tests.
+- 35 exact domain results and generated tables reproduced byte for byte.
+- 18 independently implemented direct censuses reproduced byte for byte.
+- Archive: all 243 file hashes verified.
+- Repository links, claims, authorship and result/source hashes verified.
+- Both 4-page manuscripts rebuilt without unresolved references or overfull boxes.
+- All eight rendered pages inspected; PDF/source/table hashes recorded.
+- Separate historical cellular-automata quick checker passed.

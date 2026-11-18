@@ -1,7 +1,7 @@
 # Gefaseerd uitvoeringsplan: herbeoordeling digit-dynamics
 
 - Datum: 18 november 2026
-- Status: plan opgesteld; inhoudelijke uitvoering nog niet gestart
+- Status: volledig uitgevoerd en gecontroleerd op 18 november 2026
 - Uitgangspunt: commit `99cc274024f080fc8df26adc52440ce199f21df9`
 
 ## Opdracht en beoogd resultaat
@@ -231,29 +231,33 @@ Werkzaamheden:
 
 **Eindacceptatie:**
 
-- [ ] De README is compact, feitelijk en technisch uitvoerbaar.
-- [ ] Er is één gezaghebbende codebasis en één actuele technische documentatieroute.
-- [ ] De gebruikte cijferlengte-, nul- en grondtalconventies zijn expliciet.
-- [ ] Hoofdclaims hebben een passende bewijsstatus en traceerbare onderbouwing.
-- [ ] Aangetroffen fouten zijn gecorrigeerd of zichtbaar ingetrokken, inclusief afhankelijke uitspraken.
-- [ ] Actuele attractor- en basinstatistieken gebruiken correcte cyclusidentiteiten en expliciete noemers.
-- [ ] Hashes, data en papertabellen verwijzen naar dezelfde experimenten.
-- [ ] De gedocumenteerde installatie-, test- en reproductiecommando's werken.
-- [ ] Manuscriptbronnen en PDF's komen overeen en zijn inhoudelijk en visueel gecontroleerd.
-- [ ] OEIS-verwijzingen en bijdragebeschrijvingen zijn gedateerd gecontroleerd.
-- [ ] Historische inhoud blijft traceerbaar; private AXIOM-inhoud is niet gepubliceerd.
-- [ ] Het eindrapport vermeldt de werkelijk uitgevoerde controles en resterende beperkingen.
+- [x] De README is compact, feitelijk en technisch uitvoerbaar.
+- [x] Er is één gezaghebbende codebasis en één actuele technische documentatieroute.
+- [x] De gebruikte cijferlengte-, nul- en grondtalconventies zijn expliciet.
+- [x] Hoofdclaims hebben een passende bewijsstatus en traceerbare onderbouwing.
+- [x] Aangetroffen fouten zijn gecorrigeerd of zichtbaar ingetrokken, inclusief afhankelijke uitspraken.
+- [x] Actuele attractor- en basinstatistieken gebruiken correcte cyclusidentiteiten en expliciete noemers.
+- [x] Hashes, data en papertabellen verwijzen naar dezelfde experimenten.
+- [x] De gedocumenteerde installatie-, test- en reproductiecommando's werken.
+- [x] Manuscriptbronnen en PDF's komen overeen en zijn inhoudelijk en visueel gecontroleerd.
+- [x] OEIS-verwijzingen en bijdragebeschrijvingen zijn gedateerd gecontroleerd.
+- [x] Historische inhoud blijft traceerbaar; private AXIOM-inhoud is niet gepubliceerd.
+- [x] Het eindrapport vermeldt de werkelijk uitgevoerde controles en resterende beperkingen.
 
 ## Voortgang
 
 | Fase | Status | Voorwaarde voor afronding |
 |---|---|---|
-| 0. Referentietoestand | Nog niet gestart | Inventaris en bescherming van oorspronkelijke artefacten. |
-| 1. Claims en bronnen | Nog niet gestart | Volledig hoofdclaimregister en herhaalde diagnosecontroles. |
-| 2. Semantiek | Nog niet gestart | Ondubbelzinnige definities voor alle behouden claims. |
-| 3. Implementatie | Nog niet gestart | Code en onafhankelijke controles stemmen overeen. |
-| 4. Wiskunde | Nog niet gestart | Bewijs, weerlegging of expliciete open status per claim. |
-| 5. Experimenten | Nog niet gestart | Traceerbare actuele resultaten en werkende reproductie. |
-| 6. Documentatie | Nog niet gestart | Compacte leesroute, centrale code en toegankelijk archief. |
-| 7. Manuscripten | Nog niet gestart | Gecorrigeerde bronnen en gecontroleerde PDF's. |
-| 8. Eindcontrole | Nog niet gestart | Eindacceptatie en lokale overdracht voltooid. |
+| 0. Referentietoestand | Afgerond | Inventaris en bescherming van oorspronkelijke artefacten. |
+| 1. Claims en bronnen | Afgerond | Volledig hoofdclaimregister en herhaalde diagnosecontroles. |
+| 2. Semantiek | Afgerond | Ondubbelzinnige definities voor alle behouden claims. |
+| 3. Implementatie | Afgerond | Code en onafhankelijke controles stemmen overeen. |
+| 4. Wiskunde | Afgerond | Bewijs, weerlegging of expliciete open status per claim. |
+| 5. Experimenten | Afgerond | Traceerbare actuele resultaten en werkende reproductie. |
+| 6. Documentatie | Afgerond | Compacte leesroute, centrale code en toegankelijk archief. |
+| 7. Manuscripten | Afgerond | Gecorrigeerde bronnen en gecontroleerde PDF's. |
+| 8. Eindcontrole | Afgerond | Eindacceptatie en lokale overdracht voltooid. |
+
+## Uitkomst
+
+Alle negen fasen zijn afgerond. Het [eindrapport](REPORT.md), [validatierecord](validation.json) en [voortgangsdossier](PROGRESS.md) leggen de werkelijk uitgevoerde controles en resterende beperkingen vast. De wetenschappelijke bronboom is vanuit een schone checkout en een geïsoleerde Python-omgeving gecontroleerd. De herziene papers bevatten conventionele bewijzen en eindige controles; hun bewijsstatus is niet gebaseerd op formele bewijsassistenten of externe peerreview.

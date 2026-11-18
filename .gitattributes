@@ -8,3 +8,5 @@
 *.zip binary
 *.db binary
 *.png binary
+.gitattributes text eol=lf
+.gitignore text eol=lf

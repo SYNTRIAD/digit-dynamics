@@ -1,0 +1,179 @@
+{
+  "review_date": "2026-11-18",
+  "source_commit": "2066ac41678557a863ae5f7f69f2af0a1d070072",
+  "clean_checkout": true,
+  "isolated_environment": true,
+  "python": "Python 3.11.9",
+  "commands": [
+    {
+      "arguments": [
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "-r",
+        "requirements.txt"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.14,
+      "log": ".build/validation/command_0.txt"
+    },
+    {
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.281,
+      "log": ".build/validation/command_1.txt"
+    },
+    {
+      "arguments": [
+        "scripts/reproduce.py",
+        "--out",
+        ".build/reproduction"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.344,
+      "log": ".build/validation/command_2.txt"
+    },
+    {
+      "arguments": [
+        "scripts/verify_reference.py",
+        "--out",
+        ".build/direct_verification.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.219,
+      "log": ".build/validation/command_3.txt"
+    },
+    {
+      "arguments": [
+        "scripts/check_repository.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.328,
+      "log": ".build/validation/command_4.txt"
+    },
+    {
+      "arguments": [
+        "scripts/build_papers.py",
+        "--out",
+        ".build/rebuilt-papers"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.094,
+      "log": ".build/validation/command_5.txt"
+    },
+    {
+      "arguments": [
+        "cellular-automata/verify_submissions.py",
+        "--quick"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.375,
+      "log": ".build/validation/command_6.txt"
+    }
+  ],
+  "exact_outputs_byte_identical": true,
+  "reference_evidence_byte_identical": true,
+  "pdf_visual_review": "review/pdf_review.json",
+  "repository_checks": {
+    "archive_files_verified": 243,
+    "exact_experiments_verified": 35,
+    "claims_checked": 51,
+    "claim_status_counts": {
+      "checked_finite_domain": 4,
+      "conjectured": 1,
+      "definition": 1,
+      "historical_unverified": 4,
+      "proved": 14,
+      "refuted": 24,
+      "unresolved": 3
+    },
+    "independent_censuses": 18,
+    "markdown_files_checked": 40,
+    "broken_local_links": [],
+    "sole_manuscript_author": "Remco Havenaar",
+    "coauthor_commit_trailers": false
+  },
+  "tests": {
+    "passed": 119,
+    "failed": 0,
+    "scope": "current supported package in a clean Python 3.11 virtual environment"
+  },
+  "pdfs": [
+    {
+      "file": "papers/paper_A.pdf",
+      "pages": 4,
+      "author": "Remco Havenaar",
+      "title": "Fixed Points of Digit Maps: Explicit Width Conventions and Reverse-Multiple Families",
+      "sha256": "d62bc2d36f950f343e14ad2c0639ea3e250479c3c58e66a220e6ab41771710f8",
+      "visual_review": "all pages rendered at 1600 pixels and inspected; no clipped text, overlaps, broken references or missing glyphs observed",
+      "rendering": "Poppler pdftoppm; A-1..A-4 and B-1..B-4",
+      "source_sha256": "63a113ea838b697d7305fd97cf736035ea2be23ab2490469dfed4bc08268b740",
+      "table_sha256": {
+        "basin_table.tex": "8487954cd161327be5ef7ec868ac88093deda386784818ecf2c25279b8ed7c78",
+        "composition_table.tex": "769bb5b5d08f2c86781bbb70a34406da81144589decdb84c363248e399d8906f",
+        "escape_table.tex": "5a167055569d06d5612519be84a8dd35a1e45c2f36dc2a10d81d598bbfb62d3d",
+        "kaprekar_table.tex": "bdcdb8532eeba2491edbfec229cbda5e47b48edb14f408c1f1860f30b2f7ca20"
+      }
+    },
+    {
+      "file": "papers/paper_B.pdf",
+      "pages": 4,
+      "author": "Remco Havenaar",
+      "title": "Attractor Basins of Digit Pipelines: Corrected Definitions and Exact Finite-Domain Counts",
+      "sha256": "a7f7ee85ac7cc11b79b738fed6f8ceb682d16fc04086ecf0520da7805abd5ecb",
+      "visual_review": "all pages rendered at 1600 pixels and inspected; no clipped text, overlaps, broken references or missing glyphs observed",
+      "rendering": "Poppler pdftoppm; A-1..A-4 and B-1..B-4",
+      "source_sha256": "9b7d09dd4cf65da28c457abae8737d8a6a07a99f1dc7e49176c022aa28170a37",
+      "table_sha256": {
+        "basin_table.tex": "8487954cd161327be5ef7ec868ac88093deda386784818ecf2c25279b8ed7c78",
+        "composition_table.tex": "769bb5b5d08f2c86781bbb70a34406da81144589decdb84c363248e399d8906f",
+        "escape_table.tex": "5a167055569d06d5612519be84a8dd35a1e45c2f36dc2a10d81d598bbfb62d3d",
+        "kaprekar_table.tex": "bdcdb8532eeba2491edbfec229cbda5e47b48edb14f408c1f1860f30b2f7ca20"
+      }
+    }
+  ],
+  "historical_target_counts": [
+    {
+      "pipeline_id": "dp4_then_trick",
+      "target_fixed_point": 99099,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000000,
+      "historical_count": 9658952,
+      "reviewed_count": 9658952,
+      "match": true
+    },
+    {
+      "pipeline_id": "trick_then_dp4",
+      "target_fixed_point": 26244,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 10000000,
+      "historical_count": 9967731,
+      "reviewed_count": 9967731,
+      "match": true
+    },
+    {
+      "pipeline_id": "kap_then_swap",
+      "target_fixed_point": 4176,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 1000000,
+      "historical_count": 8923,
+      "reviewed_count": 8923,
+      "match": true
+    },
+    {
+      "pipeline_id": "kap_sort_trick_kap",
+      "target_fixed_point": 99962001,
+      "lower_inclusive": 1000,
+      "upper_exclusive": 1000000,
+      "historical_count": 998718,
+      "reviewed_count": 998718,
+      "match": true
+    }
+  ],
+  "finalization_scope": "Final subsequent commit changes only review status, report and validation metadata; the scientific source tree validated here is unchanged."
+}
