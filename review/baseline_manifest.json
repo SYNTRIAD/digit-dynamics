@@ -1,0 +1,1466 @@
+{
+  "baseline_commit": "99cc274024f080fc8df26adc52440ce199f21df9",
+  "snapshot_date": "2026-11-18",
+  "snapshot_kind": "tracked working files before research changes; docs/README.md includes the already requested plan link",
+  "archive_sha256": "ac9119c40f620ab8fb57ad07790c9439f52e057417d432886968001d7978e9d9",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 591,
+      "sha256": "bc8cced3e7017e8912f5541bfae0f754b0d8214209774d82ca7727ab73bc6bae",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:.gitignore"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 16995,
+      "sha256": "4c29e7ba5a526b44bac8e6f69d96e7bb204b60261fcb1ac5dff40a2c2d3804b5",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:ARCHITECTURE.md"
+    },
+    {
+      "path": "EN/ARCHITECTURE.md",
+      "bytes": 16343,
+      "sha256": "89d7281ae9521c17c58a1375a0ed56e8a4eb063d432c1b4aa829644f459bf32a",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/ARCHITECTURE.md"
+    },
+    {
+      "path": "EN/LICENSE",
+      "bytes": 1091,
+      "sha256": "2c2b88930afb0ca702b7410cbfefea40ad1ff36b7b9547088e688a526835b964",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/LICENSE"
+    },
+    {
+      "path": "EN/README.md",
+      "bytes": 10672,
+      "sha256": "7d63e1aa9d23bb33e3ba737da83e99e87077593a9195c27b5b94ffd9fca18d6a",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/README.md"
+    },
+    {
+      "path": "EN/data/attractor_verification_report.json",
+      "bytes": 1737,
+      "sha256": "f6319ff355e39113d77608f1681d0a44393bbdc3cb45976a1ee0ee13224d4d51",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/data/attractor_verification_report.json"
+    },
+    {
+      "path": "EN/data/paper_b_hashes.json",
+      "bytes": 3710,
+      "sha256": "671df287d5b729e307c6508415e060125753df7bcecafcc4c677f241151de01b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/data/paper_b_hashes.json"
+    },
+    {
+      "path": "EN/data/results_export.json",
+      "bytes": 22903,
+      "sha256": "30537632e1b79baf6bd7f4d88c363c975ce4cedcab20f39a78610f17ba7e0be3",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/data/results_export.json"
+    },
+    {
+      "path": "EN/docs/ADVERSARIAL_AUDIT_REPORT.md",
+      "bytes": 37207,
+      "sha256": "9f3d43ed37a4d63779b4bce505397305664b39217cab3b7deb559da0d0b17893",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/ADVERSARIAL_AUDIT_REPORT.md"
+    },
+    {
+      "path": "EN/docs/DISCOVERY_ENGINES_DOCUMENTATION.md",
+      "bytes": 35210,
+      "sha256": "5165e3f27a1d2f9618c7470d00c7e5c2283459aafebc6aa36adeba610bfc4b40",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/DISCOVERY_ENGINES_DOCUMENTATION.md"
+    },
+    {
+      "path": "EN/docs/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md",
+      "bytes": 22655,
+      "sha256": "a929e41ea28dcc0e51cb687ee0ff04a8b30eecbd2f5a167d79383cdc75ab73e9",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md"
+    },
+    {
+      "path": "EN/docs/FORMAL_VERIFICATION_REPORT.md",
+      "bytes": 6669,
+      "sha256": "29b48a45175782bfbe39549f774aa182332bb19e35f75e9c504fcad16fbf6e46",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/FORMAL_VERIFICATION_REPORT.md"
+    },
+    {
+      "path": "EN/docs/LIMITATIONS.md",
+      "bytes": 12708,
+      "sha256": "b62d9aed2c0d9e7dc2ba76d30f2527314701ce5a473e621dc8a34a4d5490d91b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/LIMITATIONS.md"
+    },
+    {
+      "path": "EN/docs/LINKEDIN_REASONING_CAN_BE_LEARNED.md",
+      "bytes": 2210,
+      "sha256": "468da67e4c144a0207548c95e4790cf02fc50a7d690a6ec1dec977889175fae1",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/LINKEDIN_REASONING_CAN_BE_LEARNED.md"
+    },
+    {
+      "path": "EN/docs/MANUS_PROMPT_R6.md",
+      "bytes": 11781,
+      "sha256": "1f4111da79a486d0b98feddbab07afad5cf288832fe06696ab0d933a27b558d2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/MANUS_PROMPT_R6.md"
+    },
+    {
+      "path": "EN/docs/PUBLICATION_STRATEGY.md",
+      "bytes": 8267,
+      "sha256": "d6023c01c19dfcc46a61e55f58abb89b5cf73106de57b91e7308cdce524c7de2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/PUBLICATION_STRATEGY.md"
+    },
+    {
+      "path": "EN/docs/PV_METHODOLOGY.md",
+      "bytes": 10048,
+      "sha256": "94769ea034e6dff1df8e278f15a5ae23f7a53e67bf5882152479c0d5e4312c5e",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/PV_METHODOLOGY.md"
+    },
+    {
+      "path": "EN/docs/ROADMAP_SUBMISSION.md",
+      "bytes": 14367,
+      "sha256": "b40f336b1688586c294aebfe99d23971d4cf36648cb8d33e1b37c85e68f8bf1f",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/ROADMAP_SUBMISSION.md"
+    },
+    {
+      "path": "EN/docs/SYNTRIAD_ENGINE_vNext_AUDIT_REPORT.md",
+      "bytes": 26119,
+      "sha256": "a4d859708006264c7b5496fc60226df0932df2fb644517a28c8e6e08cd837bca",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/SYNTRIAD_ENGINE_vNext_AUDIT_REPORT.md"
+    },
+    {
+      "path": "EN/docs/WHAT_WE_DISCOVERED.md",
+      "bytes": 6638,
+      "sha256": "bcad390d5b9ec17b0b4d641b867f463388437e14157540612095cfc21bf36412",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/WHAT_WE_DISCOVERED.md"
+    },
+    {
+      "path": "EN/docs/claude-opus-isomorphism-reasoning-pattern.md",
+      "bytes": 14322,
+      "sha256": "ad715b2c0111c27c360b603ceec177314fc0047bc273f34022ac42f038310eed",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/claude-opus-isomorphism-reasoning-pattern.md"
+    },
+    {
+      "path": "EN/docs/observations_symbolic_dynamics_engine.md",
+      "bytes": 9090,
+      "sha256": "7c15a1438206100191413f6e6e346398bfd3e1d26eb2ae23d28a590c83b36777",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/observations_symbolic_dynamics_engine.md"
+    },
+    {
+      "path": "EN/docs/protocol-simulation/C003_ REVISED STRUCTURAL ANALYSIS.md",
+      "bytes": 6798,
+      "sha256": "7eeea3ff434afedb9f6376d12eb6cdc67eefd9a2ab7adc361ecfa1bb3fcd28bd",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/protocol-simulation/C003_ REVISED STRUCTURAL ANALYSIS.md"
+    },
+    {
+      "path": "EN/docs/protocol-simulation/OPERATIONAL SEMANTICS.md",
+      "bytes": 6154,
+      "sha256": "b330253a3677265cb624405b211e74e5c5263c59ba88df497c56da6ee4dbf0e1",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/protocol-simulation/OPERATIONAL SEMANTICS.md"
+    },
+    {
+      "path": "EN/docs/protocol-simulation/RESEARCH 2.0_ DELIVERY SUMMARY.md",
+      "bytes": 12735,
+      "sha256": "e3d809513266729a8d21cc2c95f860f28c593247528eb6bc86f0e0fdea4ca8f2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/protocol-simulation/RESEARCH 2.0_ DELIVERY SUMMARY.md"
+    },
+    {
+      "path": "EN/docs/protocol-simulation/Research_Meta-Spec_v1.0.pdf",
+      "bytes": 5481,
+      "sha256": "e778e7dec18638c4bd37f85e9ea13ce07ded58bb786fcb56f095b0534fe45005",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/protocol-simulation/Research_Meta-Spec_v1.0.pdf"
+    },
+    {
+      "path": "EN/docs/protocol-simulation/STRUCTURAL ANALYSIS REPORT.md",
+      "bytes": 16472,
+      "sha256": "3382db2548cad40e42fc7a7d59d1480802ee494ee086428fc1ae4c58d42b2c39",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/protocol-simulation/STRUCTURAL ANALYSIS REPORT.md"
+    },
+    {
+      "path": "EN/docs/reflections/REFLECTION_PROJECT.md",
+      "bytes": 13727,
+      "sha256": "35dab5cee15e7ada7b15ed3a9119feeb877db9bc86db6ee01e799a149c08df37",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/reflections/REFLECTION_PROJECT.md"
+    },
+    {
+      "path": "EN/docs/reflections/REFLECTION_TRIANGLE_DIALOGUE_P_k.md",
+      "bytes": 15362,
+      "sha256": "6bb000f6f39a7a4c549dd6e8e1d57698d923c6762c4732e9548eba4f2a53ace0",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/reflections/REFLECTION_TRIANGLE_DIALOGUE_P_k.md"
+    },
+    {
+      "path": "EN/docs/reflections/REFLECTION_V10.md",
+      "bytes": 5226,
+      "sha256": "296f61cc73f7f2060939b89bdc056be890cbe96f7046e3b26d8fd2977592c7ff",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/reflections/REFLECTION_V10.md"
+    },
+    {
+      "path": "EN/docs/reflections/REFLECTION_V8.md",
+      "bytes": 8554,
+      "sha256": "e36767170a02e69af5a104bba074dec99fef443da8644e467685b5b893bce87c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/reflections/REFLECTION_V8.md"
+    },
+    {
+      "path": "EN/docs/reflections/SELF_PROMPT_V10.md",
+      "bytes": 4501,
+      "sha256": "5fa6eb5d62a153700b1a2c5a299bd5e407379f49dad271ad9d0f0aa81cf0e072",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/reflections/SELF_PROMPT_V10.md"
+    },
+    {
+      "path": "EN/docs/reflections/SELF_PROMPT_V8.md",
+      "bytes": 11999,
+      "sha256": "3948b0490429cab728befae16259a52d73567e6e3b2ebf66e7843da4edae9850",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/reflections/SELF_PROMPT_V8.md"
+    },
+    {
+      "path": "EN/docs/roadmap.md",
+      "bytes": 11480,
+      "sha256": "f32ee3ee7695f9a529e931b52dc0d5df00e7161dcef69ecee32c56d35f097d4c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/docs/roadmap.md"
+    },
+    {
+      "path": "EN/early_scripts/autonomous_researcher.py",
+      "bytes": 25948,
+      "sha256": "ea09d5f64fa6db160c7e5d08ece667701492c6fcd07c1d19f4bfc5bf9d88097c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/autonomous_researcher.py"
+    },
+    {
+      "path": "EN/early_scripts/deep_analysis.py",
+      "bytes": 9089,
+      "sha256": "5beafc9d4f389f146cc8f5643238ac392ffcbcec8a4ffafa4938520744393b57",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/deep_analysis.py"
+    },
+    {
+      "path": "EN/early_scripts/extended_research_session.py",
+      "bytes": 24789,
+      "sha256": "2a87d166ba27acc1cee28cd59cfbb7422162fb5fd343e31742c3aecf7625b44b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/extended_research_session.py"
+    },
+    {
+      "path": "EN/early_scripts/extended_research_session_v5.py",
+      "bytes": 40610,
+      "sha256": "ab258a90b61ba7abda24091905bbcca15ec4644663d0bde32494b8ba17291e81",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/extended_research_session_v5.py"
+    },
+    {
+      "path": "EN/early_scripts/extended_research_session_v6.py",
+      "bytes": 34077,
+      "sha256": "cda9fa23962579ea33ff9e3ed404656119db1ca363481166a8c3ebb3b31f6edb",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/extended_research_session_v6.py"
+    },
+    {
+      "path": "EN/early_scripts/gpu_creative_research.py",
+      "bytes": 20615,
+      "sha256": "82cf7ccb1902bdd1e9d716d901b9f6dfed9507529924b7b367ffc38dd89cac16",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/gpu_creative_research.py"
+    },
+    {
+      "path": "EN/early_scripts/gpu_deep_researcher.py",
+      "bytes": 29717,
+      "sha256": "b81f34092a20df0698057c93df07febef6df6c045002662fda50afde12579b75",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/gpu_deep_researcher.py"
+    },
+    {
+      "path": "EN/early_scripts/gpu_symmetry_hunter.py",
+      "bytes": 23608,
+      "sha256": "311bb8118bc53d96083badc173c453fb0657b73ba265499afdf9cffa7f71c33f",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/gpu_symmetry_hunter.py"
+    },
+    {
+      "path": "EN/early_scripts/meta_discovery_engine.py",
+      "bytes": 34376,
+      "sha256": "e7287bc2d14989ffbda416c7439d6db81391f311847e0ea4051464cb705dc14f",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/meta_discovery_engine.py"
+    },
+    {
+      "path": "EN/early_scripts/quick_research.py",
+      "bytes": 5508,
+      "sha256": "9372a37617e22d7fb789420dc8a8c268fd295a989374fc11c10275b0f0dcc8dc",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/quick_research.py"
+    },
+    {
+      "path": "EN/early_scripts/run_discovery.py",
+      "bytes": 5163,
+      "sha256": "de1485155058095af6717a777ad6015066d9501aaaa8a20975ddd74e66f92e64",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/run_discovery.py"
+    },
+    {
+      "path": "EN/early_scripts/scoring_engine_v2.py",
+      "bytes": 17210,
+      "sha256": "d3b322ee501b77f0ebd64c506809ae63b28cc3a583567fec8a8e40f540fbef35",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/scoring_engine_v2.py"
+    },
+    {
+      "path": "EN/early_scripts/symmetry_discovery_engine.py",
+      "bytes": 28624,
+      "sha256": "299774d38afb1c821a4667ff13731f5d960f4aaea9630abe9905b12c299b7931",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/early_scripts/symmetry_discovery_engine.py"
+    },
+    {
+      "path": "EN/engines/README.md",
+      "bytes": 1963,
+      "sha256": "791c0e44529e0cc6fc3ac734732e1f6a12e178284e6865e169c3d8e6f5861460",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/engines/README.md"
+    },
+    {
+      "path": "EN/engines/abductive_reasoning_engine_v10.py",
+      "bytes": 287327,
+      "sha256": "f38190c3d9bcfe3bb9c03af8419ebe6a9770f8df1683a70355db04923322ac3b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/engines/abductive_reasoning_engine_v10.py"
+    },
+    {
+      "path": "EN/engines/abductive_reasoning_engine_v9.py",
+      "bytes": 104900,
+      "sha256": "401173ee583d3a83e8c1831e66ac16d10226733cc9212af7a6a0f99f0f0578bc",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/engines/abductive_reasoning_engine_v9.py"
+    },
+    {
+      "path": "EN/engines/autonomous_discovery_engine_v4.py",
+      "bytes": 35746,
+      "sha256": "db44f81dd86df01bdb72cafa6a0405e46eb8856e4acf3f3b45efd39e009293d5",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/engines/autonomous_discovery_engine_v4.py"
+    },
+    {
+      "path": "EN/engines/deductive_theory_engine_v8.py",
+      "bytes": 72470,
+      "sha256": "160936b493d4b16f8dabae63d48af4eb5fef478fd60d558ceb63af5f87ce95c4",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/engines/deductive_theory_engine_v8.py"
+    },
+    {
+      "path": "EN/engines/invariant_discovery_engine_v6.py",
+      "bytes": 55367,
+      "sha256": "a68ac7de1d2853e3aba72e706b402add40c0c94e95687747653122f332a8c0fb",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/engines/invariant_discovery_engine_v6.py"
+    },
+    {
+      "path": "EN/engines/meta_symmetry_engine_v5.py",
+      "bytes": 48208,
+      "sha256": "9291bcbc078924a032355b36e9b0ee280eca27106187425a46fd5a75d86e9ce0",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/engines/meta_symmetry_engine_v5.py"
+    },
+    {
+      "path": "EN/engines/symbolic_dynamics_engine_v7.py",
+      "bytes": 53643,
+      "sha256": "8550840b84b1a1965d9054e6c3efc58fb450b969ad6da66f9b16249faf54f11b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/engines/symbolic_dynamics_engine_v7.py"
+    },
+    {
+      "path": "EN/papers/paper_A.pdf",
+      "bytes": 394546,
+      "sha256": "2bf2356f5411f1d9ad26c37addd685d477cb5dd837fed468d64c04c0a023aba9",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/papers/paper_A.pdf"
+    },
+    {
+      "path": "EN/papers/paper_A.tex",
+      "bytes": 31347,
+      "sha256": "6eb05cba3d9302e00a9dcd5fdfb31ef18d9f940e51e4e258ae2db8eb2c3cfcb6",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/papers/paper_A.tex"
+    },
+    {
+      "path": "EN/papers/paper_B.pdf",
+      "bytes": 342765,
+      "sha256": "09e9eb6eba93cce114d84796952786e1d22d2f471d9cdcf6971982a0ab9d18da",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/papers/paper_B.pdf"
+    },
+    {
+      "path": "EN/papers/paper_B.tex",
+      "bytes": 22949,
+      "sha256": "cf595d463d53cea0d012dd99aad6dc41ddf3cd6fdc2deadba1ece2a02b459983",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/papers/paper_B.tex"
+    },
+    {
+      "path": "EN/requirements.txt",
+      "bytes": 84,
+      "sha256": "e25a3d1cf674e55b11880f680b2fd7a2121550081a1d60a6201431d38344d948",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/requirements.txt"
+    },
+    {
+      "path": "EN/scripts/gpu_attractor_verification.py",
+      "bytes": 19292,
+      "sha256": "abaf255fd70521250d8c37fd1b859a7558e168a41c76fdd225d72b98c065f7a8",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/scripts/gpu_attractor_verification.py"
+    },
+    {
+      "path": "EN/scripts/gpu_rigorous_analysis.py",
+      "bytes": 19666,
+      "sha256": "2a8fe0e3e626ef4c24de60ddb79d4b6df037e500bb2503dc0aadb89dd5e5eaed",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/scripts/gpu_rigorous_analysis.py"
+    },
+    {
+      "path": "EN/scripts/open_questions_analysis.py",
+      "bytes": 15782,
+      "sha256": "ed8b2fb89f84e2d1d182e69f5b9afc443bcf4bbb0d064a76c4b0ebc1d8951725",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/scripts/open_questions_analysis.py"
+    },
+    {
+      "path": "EN/scripts/reproduce.py",
+      "bytes": 8398,
+      "sha256": "3b0594a383362d0514f89043b6878ec0120771874a0f36101beec00782a33641",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/scripts/reproduce.py"
+    },
+    {
+      "path": "EN/scripts/run_experiments.py",
+      "bytes": 6669,
+      "sha256": "03a1bba3cbd05dfa500001d4da70797b112dcef23979c8cb6097b278aa4c156f",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/scripts/run_experiments.py"
+    },
+    {
+      "path": "EN/scripts/validation_runner.py",
+      "bytes": 14811,
+      "sha256": "e6fc802c321a4434ec4eb50309df61b61815c685928e8a4de65cb3c6bc5e5957",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/scripts/validation_runner.py"
+    },
+    {
+      "path": "EN/src/appendix_emitter.py",
+      "bytes": 48449,
+      "sha256": "89222e48cc70774f76142cfcaeb4fa246444e8362a911d75ab4bbbea473e476a",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/src/appendix_emitter.py"
+    },
+    {
+      "path": "EN/src/conftest.py",
+      "bytes": 1068,
+      "sha256": "f43f3913d33ca3cb70d29cd94c36450f6fe56f4e470ba6a3139e46211c180bb7",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/src/conftest.py"
+    },
+    {
+      "path": "EN/src/experiment_runner.py",
+      "bytes": 24001,
+      "sha256": "9f374eb8bb1a58c68590a0cf118f5cd3381d5c71281d842e49038d75e831e762",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/src/experiment_runner.py"
+    },
+    {
+      "path": "EN/src/feature_extractor.py",
+      "bytes": 37909,
+      "sha256": "d7f92b104847a58bf877eb1c75029a8183a35f6ddb4b9e1e3566894d9c724fd1",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/src/feature_extractor.py"
+    },
+    {
+      "path": "EN/src/hash_chain.py",
+      "bytes": 8583,
+      "sha256": "68ae9b5af7891b3a009a72290e3ee68e19dac66cbdc68b7c16e941c55a290e2d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/src/hash_chain.py"
+    },
+    {
+      "path": "EN/src/pipeline_dsl.py",
+      "bytes": 40493,
+      "sha256": "86743503566a12cba1e62a553f4787a2bd0fc64c1c055a0c123221fc2df88c3d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/src/pipeline_dsl.py"
+    },
+    {
+      "path": "EN/src/proof_engine.py",
+      "bytes": 47462,
+      "sha256": "b5ccb16d958a49ba99849410f2d13257f146c288825d5d3ba4ab614c468d0ea0",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/src/proof_engine.py"
+    },
+    {
+      "path": "EN/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/__init__.py"
+    },
+    {
+      "path": "EN/tests/test_engine.py",
+      "bytes": 32483,
+      "sha256": "04621217fdf56fbd890b97211fac75ce6f1db77739cfe093469df3f2f20f2656",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_engine.py"
+    },
+    {
+      "path": "EN/tests/test_gpu_kernels.py",
+      "bytes": 12843,
+      "sha256": "c2c4c8fb62aab1149b026c21aefdcd3be46a596f4542506bd1fb32697a1e008b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_gpu_kernels.py"
+    },
+    {
+      "path": "EN/tests/test_m0.py",
+      "bytes": 17243,
+      "sha256": "19988d203d29c0e4829dacc2e0b3bd4c22d1ad9181ae19029ccc87a4c58b9f00",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_m0.py"
+    },
+    {
+      "path": "EN/tests/test_m1.py",
+      "bytes": 13245,
+      "sha256": "7226d2131eac0921a9b852b956c06ca38e11a621d4f0aa541e7400ecad379215",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_m1.py"
+    },
+    {
+      "path": "EN/tests/test_m2.py",
+      "bytes": 12083,
+      "sha256": "d04bee48b4dbd65a94ece59c27bd44ea538bb5a42b160758419c8a5e0cfccbfe",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_m2.py"
+    },
+    {
+      "path": "EN/tests/test_m3.py",
+      "bytes": 21604,
+      "sha256": "a2fff7f533e7f5d8d803fd9703d2d32edceff6e1a6dd367ec6a73ea24275a9c7",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_m3.py"
+    },
+    {
+      "path": "EN/tests/test_m4.py",
+      "bytes": 46315,
+      "sha256": "b103d47d39b8b1f5baf6a24f44e31344c195cf893216fc5deeb9405c6b7c46a9",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_m4.py"
+    },
+    {
+      "path": "EN/tests/test_multibase.py",
+      "bytes": 12725,
+      "sha256": "7877b081048d48e6a14fbdb3e80d58a4b52f2dd02f56ebe1c86caa781884ce3d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_multibase.py"
+    },
+    {
+      "path": "EN/tests/test_operations.py",
+      "bytes": 22282,
+      "sha256": "5335da64fa5fa9b0fff03fe329f0d0bfcb4ffa32d735265c0d5490a6929adfd4",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_operations.py"
+    },
+    {
+      "path": "EN/tests/test_regression.py",
+      "bytes": 11476,
+      "sha256": "4a07a2803b58f92cbabe64cd33617215c327d2a6ebd89d479f86473eacb98534",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/tests/test_regression.py"
+    },
+    {
+      "path": "EN/validation/2026-03-04_025727/multibase_results.json",
+      "bytes": 2167,
+      "sha256": "8e3652f32b449170f6fd91676ff59dbaa419595cf6a28a2ad9af8634e8da2ade",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/validation/2026-03-04_025727/multibase_results.json"
+    },
+    {
+      "path": "EN/validation/2026-03-04_025727/paper_b_hash_comparison.json",
+      "bytes": 2831,
+      "sha256": "b072f5a4d046ec432416e3b3100fe3c244c1a04e0071b31b62547780f3173911",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/validation/2026-03-04_025727/paper_b_hash_comparison.json"
+    },
+    {
+      "path": "EN/validation/2026-03-04_025727/validation_certificate.json",
+      "bytes": 560,
+      "sha256": "771a20847dd6218a913ad791ad1f87e2355297e09d7cf1195dee1702f462b63b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/validation/2026-03-04_025727/validation_certificate.json"
+    },
+    {
+      "path": "EN/validation/2026-03-04_025727/validation_session.jsonl",
+      "bytes": 1676,
+      "sha256": "6c8e0c0d22b7ebfa4dcd98f1e008463e11d8079d2428c3ff36ffee7d5f37878d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/validation/2026-03-04_025727/validation_session.jsonl"
+    },
+    {
+      "path": "EN/validation/2026-03-04_025727/validation_summary.md",
+      "bytes": 677,
+      "sha256": "a41d8154c38806c3cf227d17d5a889f5db4da417c35f5164ddb166876e69fe68",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:EN/validation/2026-03-04_025727/validation_summary.md"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1112,
+      "sha256": "8e79d91e848dce9a58d1925fde05bb6d5b208de31b3b8ef18af8c78f19c74c00",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:LICENSE"
+    },
+    {
+      "path": "NL/ARCHITECTURE.md",
+      "bytes": 16340,
+      "sha256": "02b1fdc717b0740027054e166554336463d82fc5de332c266a3d5708a86d13b9",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/ARCHITECTURE.md"
+    },
+    {
+      "path": "NL/LICENSE",
+      "bytes": 1091,
+      "sha256": "2c2b88930afb0ca702b7410cbfefea40ad1ff36b7b9547088e688a526835b964",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/LICENSE"
+    },
+    {
+      "path": "NL/README.md",
+      "bytes": 10355,
+      "sha256": "43a070ccd2923a7e0cf44a6e88e5a25939227ae5f6a8a62a7558cf23dca799fe",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/README.md"
+    },
+    {
+      "path": "NL/data/attractor_verification_report.json",
+      "bytes": 1737,
+      "sha256": "f6319ff355e39113d77608f1681d0a44393bbdc3cb45976a1ee0ee13224d4d51",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/data/attractor_verification_report.json"
+    },
+    {
+      "path": "NL/data/paper_b_hashes.json",
+      "bytes": 3710,
+      "sha256": "671df287d5b729e307c6508415e060125753df7bcecafcc4c677f241151de01b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/data/paper_b_hashes.json"
+    },
+    {
+      "path": "NL/data/results_export.json",
+      "bytes": 22903,
+      "sha256": "30537632e1b79baf6bd7f4d88c363c975ce4cedcab20f39a78610f17ba7e0be3",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/data/results_export.json"
+    },
+    {
+      "path": "NL/docs/ADVERSARIAL_AUDIT_REPORT.md",
+      "bytes": 37207,
+      "sha256": "9f3d43ed37a4d63779b4bce505397305664b39217cab3b7deb559da0d0b17893",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/ADVERSARIAL_AUDIT_REPORT.md"
+    },
+    {
+      "path": "NL/docs/DISCOVERY_ENGINES_DOCUMENTATION.md",
+      "bytes": 35632,
+      "sha256": "86b6c02ccd49949013566b04cd4dd8ec558860396c03c66c70ea45ede4b4bce4",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/DISCOVERY_ENGINES_DOCUMENTATION.md"
+    },
+    {
+      "path": "NL/docs/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md",
+      "bytes": 22978,
+      "sha256": "af501df85a6fdd4eb6f0e47b25e939b55edc9c48cb80c207b7919e582813f628",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md"
+    },
+    {
+      "path": "NL/docs/FORMAL_VERIFICATION_REPORT.md",
+      "bytes": 7051,
+      "sha256": "3efe037cd3e492a65887982900fccb74542787cfb0128875aba493eefeb0e704",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/FORMAL_VERIFICATION_REPORT.md"
+    },
+    {
+      "path": "NL/docs/LINKEDIN_REDENEREN_KUN_JE_LEREN.md",
+      "bytes": 2238,
+      "sha256": "1640faa96d8e0e1db8ff2f407096dbe7b60469f11454413083a053517ed155e7",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/LINKEDIN_REDENEREN_KUN_JE_LEREN.md"
+    },
+    {
+      "path": "NL/docs/MANUS_PROMPT_R6.md",
+      "bytes": 12120,
+      "sha256": "4c3bc16ebd0b35028095f1bd9755e4333e1c569eaea28c22b419adeae0423c10",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/MANUS_PROMPT_R6.md"
+    },
+    {
+      "path": "NL/docs/PUBLICATION_STRATEGY.md",
+      "bytes": 8346,
+      "sha256": "00003d5bbcb8589ab9a33c2b3aabe63681e47e626ed8444403aab48fe7d37e96",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/PUBLICATION_STRATEGY.md"
+    },
+    {
+      "path": "NL/docs/ROADMAP_SUBMISSION.md",
+      "bytes": 14363,
+      "sha256": "e46c584cad29baa31632abfd6fdaf7ead4ae52adfa271097bac718f084c00801",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/ROADMAP_SUBMISSION.md"
+    },
+    {
+      "path": "NL/docs/SYNTRIAD_ENGINE_vNext_AUDIT_REPORT.md",
+      "bytes": 26119,
+      "sha256": "a4d859708006264c7b5496fc60226df0932df2fb644517a28c8e6e08cd837bca",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/SYNTRIAD_ENGINE_vNext_AUDIT_REPORT.md"
+    },
+    {
+      "path": "NL/docs/WAT_WE_ONTDEKTEN.md",
+      "bytes": 6862,
+      "sha256": "2eec3cf3e26862eebe43fce3ea0647945ee6ef8d26921a285fdb4c6c733877c6",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/WAT_WE_ONTDEKTEN.md"
+    },
+    {
+      "path": "NL/docs/beschouwingen/BESCHOUWING_DRIEHOEKSDIALOOG_P_k.md",
+      "bytes": 15684,
+      "sha256": "b9032e31d6b67cb13ade198f3f3ffd8af7b8debcf8c2547a463f4913ed6fedaf",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/beschouwingen/BESCHOUWING_DRIEHOEKSDIALOOG_P_k.md"
+    },
+    {
+      "path": "NL/docs/beschouwingen/BESCHOUWING_PROJECT.md",
+      "bytes": 14088,
+      "sha256": "5855cc71c6eb50ff6d692afca44d35a8c84acb5b444f532e1c2145ff03d186c2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/beschouwingen/BESCHOUWING_PROJECT.md"
+    },
+    {
+      "path": "NL/docs/claude-opus-isomorfie-redeneerpatroon.md",
+      "bytes": 14732,
+      "sha256": "82c640c8736b6589aa38d5b2a7097b5a681ae13aba8105ca0b2af53271e6ccd2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/claude-opus-isomorfie-redeneerpatroon.md"
+    },
+    {
+      "path": "NL/docs/observaties_symbolic_dynamics_engine.md",
+      "bytes": 9647,
+      "sha256": "98058d6fa3f6a03487d2b839551c4d3847decedbae79f4d712a668ea6d63218b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/observaties_symbolic_dynamics_engine.md"
+    },
+    {
+      "path": "NL/docs/protocol-simulatie/C003_ REVISED STRUCTURAL ANALYSIS.md",
+      "bytes": 6798,
+      "sha256": "7eeea3ff434afedb9f6376d12eb6cdc67eefd9a2ab7adc361ecfa1bb3fcd28bd",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/protocol-simulatie/C003_ REVISED STRUCTURAL ANALYSIS.md"
+    },
+    {
+      "path": "NL/docs/protocol-simulatie/OPERATIONAL SEMANTICS.md",
+      "bytes": 6154,
+      "sha256": "b330253a3677265cb624405b211e74e5c5263c59ba88df497c56da6ee4dbf0e1",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/protocol-simulatie/OPERATIONAL SEMANTICS.md"
+    },
+    {
+      "path": "NL/docs/protocol-simulatie/README.md",
+      "bytes": 692,
+      "sha256": "2f3a5fe92eee4a3ed57b37d00456755859c0cc7500a2814e110f1ac7f871ecd0",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/protocol-simulatie/README.md"
+    },
+    {
+      "path": "NL/docs/protocol-simulatie/RESEARCH 2.0_ DELIVERY SUMMARY.md",
+      "bytes": 12735,
+      "sha256": "e3d809513266729a8d21cc2c95f860f28c593247528eb6bc86f0e0fdea4ca8f2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/protocol-simulatie/RESEARCH 2.0_ DELIVERY SUMMARY.md"
+    },
+    {
+      "path": "NL/docs/protocol-simulatie/Research_Meta-Spec_v1.0.pdf",
+      "bytes": 5481,
+      "sha256": "e778e7dec18638c4bd37f85e9ea13ce07ded58bb786fcb56f095b0534fe45005",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/protocol-simulatie/Research_Meta-Spec_v1.0.pdf"
+    },
+    {
+      "path": "NL/docs/protocol-simulatie/STRUCTURAL ANALYSIS REPORT.md",
+      "bytes": 16472,
+      "sha256": "3382db2548cad40e42fc7a7d59d1480802ee494ee086428fc1ae4c58d42b2c39",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/protocol-simulatie/STRUCTURAL ANALYSIS REPORT.md"
+    },
+    {
+      "path": "NL/docs/reflecties/REFLECTION_V10.md",
+      "bytes": 5479,
+      "sha256": "421dabf53b99d892292c4528527ac518a310e0595cf94efff3c7be3af353d108",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/reflecties/REFLECTION_V10.md"
+    },
+    {
+      "path": "NL/docs/reflecties/REFLECTION_V8.md",
+      "bytes": 8732,
+      "sha256": "b5431a6e9f45dcc936ec5d86c3d27a895308dca78910a8d529224fdf167e4e86",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/reflecties/REFLECTION_V8.md"
+    },
+    {
+      "path": "NL/docs/reflecties/SELF_PROMPT_V10.md",
+      "bytes": 4775,
+      "sha256": "ee428c2d0d3b287d4fbfda48f9ab4a339bd852fb208386ab677d1d517b1311bf",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/reflecties/SELF_PROMPT_V10.md"
+    },
+    {
+      "path": "NL/docs/reflecties/SELF_PROMPT_V8.md",
+      "bytes": 12302,
+      "sha256": "fdfd6fdbb0fc509b634ca12533b305a07e85f35f6cd4aa1b56bd03c86ef1d783",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/reflecties/SELF_PROMPT_V8.md"
+    },
+    {
+      "path": "NL/docs/roadmap.md",
+      "bytes": 11934,
+      "sha256": "9f46ef82ed29df158e5f750cb37dd2a183f3173c5fcc526dd300b8f7249f794e",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/docs/roadmap.md"
+    },
+    {
+      "path": "NL/early_scripts/autonomous_researcher.py",
+      "bytes": 26104,
+      "sha256": "1797de9eb7ce6c88f731362e8497b99f64d376f597b48b7910de3c13cb9d940b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/autonomous_researcher.py"
+    },
+    {
+      "path": "NL/early_scripts/deep_analysis.py",
+      "bytes": 9187,
+      "sha256": "b115252e732d7e1a0172b60b258a5337cbbb7b8bcc9cd5e752a5c3c2c3c72888",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/deep_analysis.py"
+    },
+    {
+      "path": "NL/early_scripts/extended_research_session.py",
+      "bytes": 25046,
+      "sha256": "22ebbd368c0256788f953a426efdd0bb8d00d19c303b7ddfbfa870e456de5d02",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/extended_research_session.py"
+    },
+    {
+      "path": "NL/early_scripts/extended_research_session_v5.py",
+      "bytes": 42006,
+      "sha256": "73e392ca44c561503478aa76de34dda4ebab23d3a2f5f4aabbe99fda96790c62",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/extended_research_session_v5.py"
+    },
+    {
+      "path": "NL/early_scripts/extended_research_session_v6.py",
+      "bytes": 34847,
+      "sha256": "08fa592b78aa6e9b01d7fd6e8741cd0ba43ba8bbfa0e52f505275f9daa710d01",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/extended_research_session_v6.py"
+    },
+    {
+      "path": "NL/early_scripts/gpu_creative_research.py",
+      "bytes": 21302,
+      "sha256": "0ececd3957473a271a2cc192b8215dc9bd0894fb76fea616554e999f99136acf",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/gpu_creative_research.py"
+    },
+    {
+      "path": "NL/early_scripts/gpu_deep_researcher.py",
+      "bytes": 30738,
+      "sha256": "805ed69b203bc17c3c0391525f4271355972c07434c04eced0909bf0d7a5179d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/gpu_deep_researcher.py"
+    },
+    {
+      "path": "NL/early_scripts/gpu_symmetry_hunter.py",
+      "bytes": 24317,
+      "sha256": "e2f6a5da6509cbb2537b536f9ab386aff5f8e33353b926e51ef361a8096d2c66",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/gpu_symmetry_hunter.py"
+    },
+    {
+      "path": "NL/early_scripts/meta_discovery_engine.py",
+      "bytes": 35396,
+      "sha256": "ff2b505b6289fe548269711dc6abf70aa24fee8b2e27b0431afc69ddb516e233",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/meta_discovery_engine.py"
+    },
+    {
+      "path": "NL/early_scripts/quick_research.py",
+      "bytes": 5711,
+      "sha256": "b504c549f7c5d6bb0a104cd57bea29f9ddd8c449032d169abfc1007f0f200c81",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/quick_research.py"
+    },
+    {
+      "path": "NL/early_scripts/run_discovery.py",
+      "bytes": 5355,
+      "sha256": "bd75494aeadb93a14550919c33f1fb850c142df454cb60482db8db8c854f3d70",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/run_discovery.py"
+    },
+    {
+      "path": "NL/early_scripts/scoring_engine_v2.py",
+      "bytes": 17210,
+      "sha256": "d3b322ee501b77f0ebd64c506809ae63b28cc3a583567fec8a8e40f540fbef35",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/scoring_engine_v2.py"
+    },
+    {
+      "path": "NL/early_scripts/symmetry_discovery_engine.py",
+      "bytes": 29523,
+      "sha256": "731a61e4cb6f062caacce0b9a5f882b694096dd0f05288d00913fb5b29c8ee60",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/early_scripts/symmetry_discovery_engine.py"
+    },
+    {
+      "path": "NL/engines/README.md",
+      "bytes": 1963,
+      "sha256": "791c0e44529e0cc6fc3ac734732e1f6a12e178284e6865e169c3d8e6f5861460",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/engines/README.md"
+    },
+    {
+      "path": "NL/engines/abductive_reasoning_engine_v10.py",
+      "bytes": 289027,
+      "sha256": "77f11182c1e57af9a779d6b0d5497c19cafc26a4d49c5fdbd13ec2e6b03f17b3",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/engines/abductive_reasoning_engine_v10.py"
+    },
+    {
+      "path": "NL/engines/abductive_reasoning_engine_v9.py",
+      "bytes": 104969,
+      "sha256": "298706bb4bcebe632bbe99c4e7dd7877f59c420f2a14c8503ea604541f9a69ad",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/engines/abductive_reasoning_engine_v9.py"
+    },
+    {
+      "path": "NL/engines/autonomous_discovery_engine_v4.py",
+      "bytes": 35825,
+      "sha256": "1f171ed8536d3cab385944ad5087a374788b5e0e55fb68c2f8105ca63a4a2168",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/engines/autonomous_discovery_engine_v4.py"
+    },
+    {
+      "path": "NL/engines/deductive_theory_engine_v8.py",
+      "bytes": 72509,
+      "sha256": "88304d93c573e8c6ea1ed16f66e59f707bed3560dfd2159a0de942897569a52d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/engines/deductive_theory_engine_v8.py"
+    },
+    {
+      "path": "NL/engines/invariant_discovery_engine_v6.py",
+      "bytes": 55596,
+      "sha256": "4a6c4e5b379414c057b834534c9c7199fade15790fb5aa4ff2013cad5be9046d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/engines/invariant_discovery_engine_v6.py"
+    },
+    {
+      "path": "NL/engines/meta_symmetry_engine_v5.py",
+      "bytes": 48388,
+      "sha256": "77cb7a984da3a6019687403fdbb83fbb1f440958bf3c3f27de97dc86837a5f60",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/engines/meta_symmetry_engine_v5.py"
+    },
+    {
+      "path": "NL/engines/symbolic_dynamics_engine_v7.py",
+      "bytes": 53874,
+      "sha256": "5384e5f0ddfbb38fa0a6774747c6c87c04df3277a835796a1efa69e715bd2aef",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/engines/symbolic_dynamics_engine_v7.py"
+    },
+    {
+      "path": "NL/papers/paper_A.pdf",
+      "bytes": 392660,
+      "sha256": "a2a78acc4fab08984c4c149d8311a3ce01bd39eb23092bd392a2202d9a7dac6c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/papers/paper_A.pdf"
+    },
+    {
+      "path": "NL/papers/paper_A.tex",
+      "bytes": 32176,
+      "sha256": "ef68feeecc89fc1517a4850ce335934a93d0db7684703f5bf78b12d01df33908",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/papers/paper_A.tex"
+    },
+    {
+      "path": "NL/papers/paper_B.pdf",
+      "bytes": 345562,
+      "sha256": "b9fb7f583cf75152c9305ab8c594bd5df6b404dfadf988b703791762eff33306",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/papers/paper_B.pdf"
+    },
+    {
+      "path": "NL/papers/paper_B.tex",
+      "bytes": 23664,
+      "sha256": "cc2141b3d46f1632c41eb1c995a8b8fac82f3dc93f97b682d907de4d92873535",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/papers/paper_B.tex"
+    },
+    {
+      "path": "NL/requirements.txt",
+      "bytes": 84,
+      "sha256": "e25a3d1cf674e55b11880f680b2fd7a2121550081a1d60a6201431d38344d948",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/requirements.txt"
+    },
+    {
+      "path": "NL/scripts/gpu_attractor_verification.py",
+      "bytes": 19386,
+      "sha256": "563512bf19e6949ad984b6adb7bb2683e3f3a2c85eb8509767cf8ac31dc4f93b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/scripts/gpu_attractor_verification.py"
+    },
+    {
+      "path": "NL/scripts/gpu_rigorous_analysis.py",
+      "bytes": 19858,
+      "sha256": "7122a2afc75868f8e4c45a7914c7debe8d440fd3c94c73cae833142fc022694b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/scripts/gpu_rigorous_analysis.py"
+    },
+    {
+      "path": "NL/scripts/open_questions_analysis.py",
+      "bytes": 15782,
+      "sha256": "ed8b2fb89f84e2d1d182e69f5b9afc443bcf4bbb0d064a76c4b0ebc1d8951725",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/scripts/open_questions_analysis.py"
+    },
+    {
+      "path": "NL/scripts/reproduce.py",
+      "bytes": 8398,
+      "sha256": "3b0594a383362d0514f89043b6878ec0120771874a0f36101beec00782a33641",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/scripts/reproduce.py"
+    },
+    {
+      "path": "NL/scripts/run_experiments.py",
+      "bytes": 6669,
+      "sha256": "03a1bba3cbd05dfa500001d4da70797b112dcef23979c8cb6097b278aa4c156f",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/scripts/run_experiments.py"
+    },
+    {
+      "path": "NL/scripts/validation_runner.py",
+      "bytes": 14811,
+      "sha256": "e6fc802c321a4434ec4eb50309df61b61815c685928e8a4de65cb3c6bc5e5957",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/scripts/validation_runner.py"
+    },
+    {
+      "path": "NL/src/appendix_emitter.py",
+      "bytes": 48447,
+      "sha256": "826dcdb2fb590696c0350fc836adc3d8e0f3f32aaf7f399eed4db0eeae446415",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/src/appendix_emitter.py"
+    },
+    {
+      "path": "NL/src/conftest.py",
+      "bytes": 1066,
+      "sha256": "ef46f0b070a578789f9e1e12f5d72bc424fb764f0152f906b12deb21d51b51ac",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/src/conftest.py"
+    },
+    {
+      "path": "NL/src/experiment_runner.py",
+      "bytes": 23999,
+      "sha256": "30670e1d923f5b6d24e58d75855d04521ed61191bc3a75ed066f7d6bbf5c2d5a",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/src/experiment_runner.py"
+    },
+    {
+      "path": "NL/src/feature_extractor.py",
+      "bytes": 37907,
+      "sha256": "af6458f51bf0db2d43f63d667d40a008558034db78597e7d24421b994049562e",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/src/feature_extractor.py"
+    },
+    {
+      "path": "NL/src/hash_chain.py",
+      "bytes": 8583,
+      "sha256": "68ae9b5af7891b3a009a72290e3ee68e19dac66cbdc68b7c16e941c55a290e2d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/src/hash_chain.py"
+    },
+    {
+      "path": "NL/src/pipeline_dsl.py",
+      "bytes": 40491,
+      "sha256": "9fa79e9d84f2399241f3f30ab6d640444fa1d83022724ef489b7a1594dc49ffb",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/src/pipeline_dsl.py"
+    },
+    {
+      "path": "NL/src/proof_engine.py",
+      "bytes": 47460,
+      "sha256": "5d20e7291169413cbb63c6df4c19a54cc11ba4741128799edefcd2f4570501e1",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/src/proof_engine.py"
+    },
+    {
+      "path": "NL/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/__init__.py"
+    },
+    {
+      "path": "NL/tests/test_engine.py",
+      "bytes": 32688,
+      "sha256": "be3f5f0e3d0fd89780059d8547a17df446d95bced8a92b37a5ff602fe2d6d2c9",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_engine.py"
+    },
+    {
+      "path": "NL/tests/test_gpu_kernels.py",
+      "bytes": 12843,
+      "sha256": "c2c4c8fb62aab1149b026c21aefdcd3be46a596f4542506bd1fb32697a1e008b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_gpu_kernels.py"
+    },
+    {
+      "path": "NL/tests/test_m0.py",
+      "bytes": 17243,
+      "sha256": "19988d203d29c0e4829dacc2e0b3bd4c22d1ad9181ae19029ccc87a4c58b9f00",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_m0.py"
+    },
+    {
+      "path": "NL/tests/test_m1.py",
+      "bytes": 13245,
+      "sha256": "7226d2131eac0921a9b852b956c06ca38e11a621d4f0aa541e7400ecad379215",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_m1.py"
+    },
+    {
+      "path": "NL/tests/test_m2.py",
+      "bytes": 12083,
+      "sha256": "d04bee48b4dbd65a94ece59c27bd44ea538bb5a42b160758419c8a5e0cfccbfe",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_m2.py"
+    },
+    {
+      "path": "NL/tests/test_m3.py",
+      "bytes": 21604,
+      "sha256": "a2fff7f533e7f5d8d803fd9703d2d32edceff6e1a6dd367ec6a73ea24275a9c7",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_m3.py"
+    },
+    {
+      "path": "NL/tests/test_m4.py",
+      "bytes": 46315,
+      "sha256": "b103d47d39b8b1f5baf6a24f44e31344c195cf893216fc5deeb9405c6b7c46a9",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_m4.py"
+    },
+    {
+      "path": "NL/tests/test_multibase.py",
+      "bytes": 12725,
+      "sha256": "7877b081048d48e6a14fbdb3e80d58a4b52f2dd02f56ebe1c86caa781884ce3d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_multibase.py"
+    },
+    {
+      "path": "NL/tests/test_operations.py",
+      "bytes": 22282,
+      "sha256": "5335da64fa5fa9b0fff03fe329f0d0bfcb4ffa32d735265c0d5490a6929adfd4",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_operations.py"
+    },
+    {
+      "path": "NL/tests/test_regression.py",
+      "bytes": 11476,
+      "sha256": "4a07a2803b58f92cbabe64cd33617215c327d2a6ebd89d479f86473eacb98534",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:NL/tests/test_regression.py"
+    },
+    {
+      "path": "README-NL.md",
+      "bytes": 11034,
+      "sha256": "f5a720b75df57ca54ab52e3632bfa0cb5d35b354e60afcb1fb47e032c545399c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:README-NL.md"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10665,
+      "sha256": "3ba03441b11b33850ab70c968f2e9cd122ebcaac4e15da5af95b3fa0051b8143",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:README.md"
+    },
+    {
+      "path": "assets/convergence-pattern.png",
+      "bytes": 6571180,
+      "sha256": "d66db03cf0ccb61bf5fe689c927ffb2950a44d3eef7c3b4569895646e754af60",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:assets/convergence-pattern.png"
+    },
+    {
+      "path": "assets/emergence-mechanisms.md",
+      "bytes": 9163,
+      "sha256": "fe14b9bef9479887231323847c266c38948147a7eac0ed82179cad6f19e75514",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:assets/emergence-mechanisms.md"
+    },
+    {
+      "path": "cellular-automata/README.md",
+      "bytes": 2899,
+      "sha256": "53e93e7fef68033b571922a7ced6391362ae82eb523006078e349850f1252639",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/README.md"
+    },
+    {
+      "path": "cellular-automata/oeis/A000204/A000204_SUBMISSION.txt",
+      "bytes": 4268,
+      "sha256": "2bb1ffdf216e74cb88c8c2d57b49e53de6e530795d8efd702aae22ffedd75f4c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/oeis/A000204/A000204_SUBMISSION.txt"
+    },
+    {
+      "path": "cellular-automata/oeis/A001644/A001644_SUBMISSION.txt",
+      "bytes": 4958,
+      "sha256": "bbe467e7d89bfe14355fcb5738a9da0fafbf4756d0ab087d672025e2291d842f",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/oeis/A001644/A001644_SUBMISSION.txt"
+    },
+    {
+      "path": "cellular-automata/oeis/README.md",
+      "bytes": 1101,
+      "sha256": "110c5a32b69dd635dbbcb12ee432241f6c8b0cc6db335e2862985a6cceeaed16",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/oeis/README.md"
+    },
+    {
+      "path": "cellular-automata/runs/RES-001_axiom_5683fce6/README.md",
+      "bytes": 785,
+      "sha256": "d4b79bc8bc9ebd2e34fbae833c414911d4198113abddfc0aa3bdb8f3731e0cd9",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-001_axiom_5683fce6/README.md"
+    },
+    {
+      "path": "cellular-automata/runs/RES-001_axiom_5683fce6/analysis.json",
+      "bytes": 2211,
+      "sha256": "8938d6b3cdda84c47a50a42005646e8722df1346e7c6c6442e5171ab2bf5ae2e",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-001_axiom_5683fce6/analysis.json"
+    },
+    {
+      "path": "cellular-automata/runs/RES-001_axiom_5683fce6/certificate.json",
+      "bytes": 1011,
+      "sha256": "b258878bcace51d2547dfeb02c483b1529299dab688fd0eddd51e69a3780925b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-001_axiom_5683fce6/certificate.json"
+    },
+    {
+      "path": "cellular-automata/runs/RES-001_axiom_5683fce6/oeis_results.json",
+      "bytes": 1501,
+      "sha256": "b3c0aa7bf6d12324c9b8fc0321dd101c4ce5456f22bc7993b00709c7c1e186da",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-001_axiom_5683fce6/oeis_results.json"
+    },
+    {
+      "path": "cellular-automata/runs/RES-001_axiom_5683fce6/session_stats.json",
+      "bytes": 250,
+      "sha256": "6ae029cce9e66aaae78441ffb5742c29073f3bd3b4468f364d751d95464a130b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-001_axiom_5683fce6/session_stats.json"
+    },
+    {
+      "path": "cellular-automata/runs/RES-001_axiom_5683fce6/summary.md",
+      "bytes": 1387,
+      "sha256": "f91811c16afe9b7420030d1371c7802dd97bc8e962b5fd8b9d21774903cd984c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-001_axiom_5683fce6/summary.md"
+    },
+    {
+      "path": "cellular-automata/runs/RES-003_axiom_baf19226/certificate.json",
+      "bytes": 960,
+      "sha256": "2a6a352c5f6423ea95fe907ef4b23026ff329cdd42544e0a205e9970e015bfde",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-003_axiom_baf19226/certificate.json"
+    },
+    {
+      "path": "cellular-automata/runs/RES-003_axiom_baf19226/oeis_results.json",
+      "bytes": 2244,
+      "sha256": "a91b3fe45272c833e1531b873c5afd4d23032ef5ab13d0f5979b7abfe734b13d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-003_axiom_baf19226/oeis_results.json"
+    },
+    {
+      "path": "cellular-automata/runs/RES-003_axiom_baf19226/summary.md",
+      "bytes": 1857,
+      "sha256": "031b5a05362408c206cbd7b46359894a282e1ae1656a1d43bdff34571a9c99ed",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/runs/RES-003_axiom_baf19226/summary.md"
+    },
+    {
+      "path": "cellular-automata/verify_submissions.py",
+      "bytes": 8641,
+      "sha256": "923b0f84397a294ec73bb118eeb01430c06bd47f425a47c41e043ed588e38842",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:cellular-automata/verify_submissions.py"
+    },
+    {
+      "path": "data/attractor_verification_report.json",
+      "bytes": 1737,
+      "sha256": "f6319ff355e39113d77608f1681d0a44393bbdc3cb45976a1ee0ee13224d4d51",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:data/attractor_verification_report.json"
+    },
+    {
+      "path": "data/paper_b_hashes.json",
+      "bytes": 3710,
+      "sha256": "671df287d5b729e307c6508415e060125753df7bcecafcc4c677f241151de01b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:data/paper_b_hashes.json"
+    },
+    {
+      "path": "data/results.db",
+      "bytes": 86016,
+      "sha256": "d1d97447e2e80513ef13f3d25e8d7aed2d2f3db12f259fed61cc1a2a6bd9ca0b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:data/results.db"
+    },
+    {
+      "path": "data/results_export.json",
+      "bytes": 22903,
+      "sha256": "30537632e1b79baf6bd7f4d88c363c975ce4cedcab20f39a78610f17ba7e0be3",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:data/results_export.json"
+    },
+    {
+      "path": "docs/EN/DISCOVERY_ENGINES_DOCUMENTATION.md",
+      "bytes": 36367,
+      "sha256": "aae3626e2bd3d50a5d8e294cc05effa3212978d0ffb0ccb0650f03185213f3c2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/EN/DISCOVERY_ENGINES_DOCUMENTATION.md"
+    },
+    {
+      "path": "docs/EN/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md",
+      "bytes": 23130,
+      "sha256": "5ff6ced3dcebbeabd33e773affff1b5e8aee6d140f0797457981a66f2335d14b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/EN/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md"
+    },
+    {
+      "path": "docs/EN/FORMAL_VERIFICATION_REPORT.md",
+      "bytes": 6886,
+      "sha256": "ff6f545ab3926fb8b5dbd4bc99223276b1eaddea6c26469c804a51d570035891",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/EN/FORMAL_VERIFICATION_REPORT.md"
+    },
+    {
+      "path": "docs/EN/LIMITATIONS.md",
+      "bytes": 13059,
+      "sha256": "e37e9284da786ffa07ddf6cd1377ae0edd063dfea6b59cc472519217bc46f06b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/EN/LIMITATIONS.md"
+    },
+    {
+      "path": "docs/EN/PV_METHODOLOGY.md",
+      "bytes": 10324,
+      "sha256": "a3572902f108a9cfb040a250bb1cd33aba592ef4453a040236f517142b1603c0",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/EN/PV_METHODOLOGY.md"
+    },
+    {
+      "path": "docs/EN/WHAT_WE_DISCOVERED.md",
+      "bytes": 6758,
+      "sha256": "07b45330913b31b0fb9b79b0814f16d5e33ce0399bca096566941bb8f614488b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/EN/WHAT_WE_DISCOVERED.md"
+    },
+    {
+      "path": "docs/EN/observations_symbolic_dynamics_engine.md",
+      "bytes": 9250,
+      "sha256": "123cfd5ea38d1c2a131dd313418e741c008262f50de08dd5e7dcc7d358605993",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/EN/observations_symbolic_dynamics_engine.md"
+    },
+    {
+      "path": "docs/NL/BEPERKINGEN.md",
+      "bytes": 13871,
+      "sha256": "2cc89ba81ea3ac93870515a5047c7ad45b6e84b0532e66bf7bd46c9ab71fd0b3",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/NL/BEPERKINGEN.md"
+    },
+    {
+      "path": "docs/NL/DISCOVERY_ENGINES_DOCUMENTATION.md",
+      "bytes": 36824,
+      "sha256": "fac93bf3daaafc017ebc4f03836284bacf90bfd957f43ed00d0ffdd8c5a6e347",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/NL/DISCOVERY_ENGINES_DOCUMENTATION.md"
+    },
+    {
+      "path": "docs/NL/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md",
+      "bytes": 23441,
+      "sha256": "8fe229a6dc176e8dcfc2b1acdd2a5c4da0051870784a3d93551d24fd06439437",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/NL/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md"
+    },
+    {
+      "path": "docs/NL/FORMAL_VERIFICATION_REPORT.md",
+      "bytes": 7268,
+      "sha256": "a893abc9c48a2eba23914f948e5be6a7e7c8e544159b87bc60b979f7fda69f11",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/NL/FORMAL_VERIFICATION_REPORT.md"
+    },
+    {
+      "path": "docs/NL/PV_METHODOLOGIE.md",
+      "bytes": 10844,
+      "sha256": "5af890429853990ade702828160c35c2d9e08203a55ba19867375ee5f602c9fa",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/NL/PV_METHODOLOGIE.md"
+    },
+    {
+      "path": "docs/NL/WAT_WE_ONTDEKTEN.md",
+      "bytes": 6999,
+      "sha256": "6eba373bbc83477521df94da30746bc48f25386411c17660466ee76edb886070",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/NL/WAT_WE_ONTDEKTEN.md"
+    },
+    {
+      "path": "docs/NL/observaties_symbolic_dynamics_engine.md",
+      "bytes": 9799,
+      "sha256": "dda274137ad91fbaea80d6f7b8ba022ab385457d803c00ecf7f1e9e98d31228f",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/NL/observaties_symbolic_dynamics_engine.md"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 1963,
+      "sha256": "1ddebed33d7e7273d986ffd6a6eabfe5da603338559c51f16334787b6df445fb",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:docs/README.md"
+    },
+    {
+      "path": "engines/README.md",
+      "bytes": 2005,
+      "sha256": "8b1fda1d5a092cfaaae7c56ce5777a79628c3a08376205e89508ef5bc7e38e10",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:engines/README.md"
+    },
+    {
+      "path": "engines/abductive_reasoning_engine_v10.py",
+      "bytes": 293820,
+      "sha256": "646d7990e1a06c6a6791ec28787de920aa7f2a7a3df973d696000b6626175d97",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:engines/abductive_reasoning_engine_v10.py"
+    },
+    {
+      "path": "engines/abductive_reasoning_engine_v9.py",
+      "bytes": 107236,
+      "sha256": "0c7de82ef58bda78f9f52e3e13244439bdf95111b11079704d9d1c7ee0051e91",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:engines/abductive_reasoning_engine_v9.py"
+    },
+    {
+      "path": "engines/autonomous_discovery_engine_v4.py",
+      "bytes": 36736,
+      "sha256": "9f2203b80e898cde81d112fa71881ded39fc4602ccdb4266ff29a5e1234a6330",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:engines/autonomous_discovery_engine_v4.py"
+    },
+    {
+      "path": "engines/deductive_theory_engine_v8.py",
+      "bytes": 74209,
+      "sha256": "a9879fd92ac14dc1bfda8b3949ef3e50df68434b2c222f6670c9eb478d8adeb3",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:engines/deductive_theory_engine_v8.py"
+    },
+    {
+      "path": "engines/invariant_discovery_engine_v6.py",
+      "bytes": 56782,
+      "sha256": "be82ae38b097d7abfe4d4c95158635f9a07b19378939d546ec95732ce6dc0110",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:engines/invariant_discovery_engine_v6.py"
+    },
+    {
+      "path": "engines/meta_symmetry_engine_v5.py",
+      "bytes": 49555,
+      "sha256": "dc827a305e36de77e9e3bc19d7fccaa7db6ef0faa57408513ed7b40e61bd7d18",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:engines/meta_symmetry_engine_v5.py"
+    },
+    {
+      "path": "engines/symbolic_dynamics_engine_v7.py",
+      "bytes": 55056,
+      "sha256": "2bbe84d0da6847bbef9b9ba9e390d578b990ca468cc1549bd7bb8d0a2be77116",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:engines/symbolic_dynamics_engine_v7.py"
+    },
+    {
+      "path": "papers/paper_A.pdf",
+      "bytes": 380297,
+      "sha256": "a74be8a2e5e5b1c2b1686a8b132b24f29caf970dd0c9f10b53fa090da0ac5997",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:papers/paper_A.pdf"
+    },
+    {
+      "path": "papers/paper_A.tex",
+      "bytes": 32439,
+      "sha256": "d08c368ad17465397455877052ede670325352a221828e35fa43f0e4c62865fb",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:papers/paper_A.tex"
+    },
+    {
+      "path": "papers/paper_B.pdf",
+      "bytes": 332781,
+      "sha256": "59f47cebd91717fd430459602b1cc360ad7476eea9e91ae2cd4592bf6fc71bb0",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:papers/paper_B.pdf"
+    },
+    {
+      "path": "papers/paper_B.tex",
+      "bytes": 23646,
+      "sha256": "f40471b0fb3533587542e910180b73812582a3cdf7e6c72cf5b77baec2febb28",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:papers/paper_B.tex"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 88,
+      "sha256": "84662549f247a7f0ead7a050d42d28623f1ba3cc602e1e0bce02021a6a492403",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:requirements.txt"
+    },
+    {
+      "path": "scripts/gpu_attractor_verification.py",
+      "bytes": 19879,
+      "sha256": "9d68cc1dc20a17645bd555933f4911c48c0dca5f5a5c41b0db4ca96e3834580a",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:scripts/gpu_attractor_verification.py"
+    },
+    {
+      "path": "scripts/gpu_rigorous_analysis.py",
+      "bytes": 20282,
+      "sha256": "9a96e95da6b1c4150f0b32b274e48d10d9f01b0442a6ac899bf164fa9b382a3d",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:scripts/gpu_rigorous_analysis.py"
+    },
+    {
+      "path": "scripts/open_questions_analysis.py",
+      "bytes": 16233,
+      "sha256": "849cf2bf10bf56aa9c048f8e740db88e6fa2124f265575dade1fff2f888e666c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:scripts/open_questions_analysis.py"
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "bytes": 8631,
+      "sha256": "10db9bcaa7989ccd7962d7d372e8f598d335f35327f342e2fa3f09d0dc6e9808",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:scripts/reproduce.py"
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "bytes": 6846,
+      "sha256": "3d9d20e2590e9f35b1e6a0a3be252efbeca42a39c754be3a6be3e11080c04c97",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:scripts/run_experiments.py"
+    },
+    {
+      "path": "scripts/validation_runner.py",
+      "bytes": 15231,
+      "sha256": "0e9d25a06d04cb059c4a4bdc2940ab46c1b169a8d234b3aede1dbf615cc539ac",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:scripts/validation_runner.py"
+    },
+    {
+      "path": "src/appendix_emitter.py",
+      "bytes": 49626,
+      "sha256": "b5fcc26c0482fd3cbd3be7f1977cde69dfd508f47c8c6b579ea8f5451f363920",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:src/appendix_emitter.py"
+    },
+    {
+      "path": "src/conftest.py",
+      "bytes": 1162,
+      "sha256": "5977998f1882c5d05b5c07eca17b0388c6cae76edbedac4fdea46009fbcb867c",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:src/conftest.py"
+    },
+    {
+      "path": "src/experiment_runner.py",
+      "bytes": 24642,
+      "sha256": "7268ca9ea6f3fb42c573cdaf4b0ebf2f946ec16d152264f5cfc0d7e83eb76cb1",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:src/experiment_runner.py"
+    },
+    {
+      "path": "src/feature_extractor.py",
+      "bytes": 38821,
+      "sha256": "aab9826cf730d7fb455c29d69b99e2e800250719a096b48b14b7a78892c72cd2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:src/feature_extractor.py"
+    },
+    {
+      "path": "src/hash_chain.py",
+      "bytes": 8871,
+      "sha256": "67f1444fe659302121b7d84b9c29dc9fd5e1681350269d5c2d4ce8b9fa140d01",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:src/hash_chain.py"
+    },
+    {
+      "path": "src/pipeline_dsl.py",
+      "bytes": 48372,
+      "sha256": "c68648daf84656af2d17612fe768df46661758638fb701788c8b55889027c9e2",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:src/pipeline_dsl.py"
+    },
+    {
+      "path": "src/proof_engine.py",
+      "bytes": 48620,
+      "sha256": "710e8f92027b17a50743fd808718a6fa283b7624a8405cf1de22ea2b76b813a4",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:src/proof_engine.py"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/__init__.py"
+    },
+    {
+      "path": "tests/test_engine.py",
+      "bytes": 33336,
+      "sha256": "330541b7d23cadfd12c8eaab1ad02caf19079ea318b2b532a2fe9cb0a9f3a99a",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/test_engine.py"
+    },
+    {
+      "path": "tests/test_gpu_kernels.py",
+      "bytes": 12843,
+      "sha256": "c2c4c8fb62aab1149b026c21aefdcd3be46a596f4542506bd1fb32697a1e008b",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/test_gpu_kernels.py"
+    },
+    {
+      "path": "tests/test_m0.py",
+      "bytes": 17695,
+      "sha256": "6203919d95969bafcb2469630bb98ec774dd56d76e3a50966dcb27e9936af702",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/test_m0.py"
+    },
+    {
+      "path": "tests/test_m1.py",
+      "bytes": 13604,
+      "sha256": "a530b9b25ed0758d91490a9f01c1fd9250f7bbdd1986b8a7acfd605a6a7274c7",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/test_m1.py"
+    },
+    {
+      "path": "tests/test_m2.py",
+      "bytes": 12430,
+      "sha256": "3278633cac9a48b321f4982e72b62769f6a5e0bb4d4707bddfc1474abc1c2682",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/test_m2.py"
+    },
+    {
+      "path": "tests/test_m3.py",
+      "bytes": 22179,
+      "sha256": "ec0bae658416adb0a68222cfec17c0bab37bbc7e269558b83cbc8d2b2d8896e4",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/test_m3.py"
+    },
+    {
+      "path": "tests/test_m4.py",
+      "bytes": 47440,
+      "sha256": "fd6079bcbd71ae909ef33eec086e337963ce30194063cb9767bb896adb689c03",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/test_m4.py"
+    },
+    {
+      "path": "tests/test_multibase.py",
+      "bytes": 13041,
+      "sha256": "081c7b3724f9513c1bec683c7e7ea7df55c39d6dee73ebc74fe873d54b4c93d3",
+      "baseline_commit_path": "99cc274024f080fc8df26adc52440ce199f21df9:tests/test_multibase.py"
+    }
+  ]
+}

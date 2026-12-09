@@ -1,0 +1,218 @@
+{
+  "checks": [
+    {
+      "inputs": 900,
+      "k": 3,
+      "match": true,
+      "max_entry_steps": 3,
+      "steps": [
+        "truc_1089",
+        "digit_pow4"
+      ]
+    },
+    {
+      "inputs": 9000,
+      "k": 4,
+      "match": true,
+      "max_entry_steps": 5,
+      "steps": [
+        "truc_1089",
+        "digit_pow4"
+      ]
+    },
+    {
+      "inputs": 90000,
+      "k": 5,
+      "match": true,
+      "max_entry_steps": 4,
+      "steps": [
+        "truc_1089",
+        "digit_pow4"
+      ]
+    },
+    {
+      "inputs": 900,
+      "k": 3,
+      "match": true,
+      "max_entry_steps": 4,
+      "steps": [
+        "digit_pow4",
+        "truc_1089"
+      ]
+    },
+    {
+      "inputs": 9000,
+      "k": 4,
+      "match": true,
+      "max_entry_steps": 5,
+      "steps": [
+        "digit_pow4",
+        "truc_1089"
+      ]
+    },
+    {
+      "inputs": 90000,
+      "k": 5,
+      "match": true,
+      "max_entry_steps": 5,
+      "steps": [
+        "digit_pow4",
+        "truc_1089"
+      ]
+    },
+    {
+      "inputs": 900,
+      "k": 3,
+      "match": true,
+      "max_entry_steps": 1,
+      "steps": [
+        "truc_1089",
+        "digit_pow4",
+        "digit_pow4",
+        "truc_1089"
+      ]
+    },
+    {
+      "inputs": 9000,
+      "k": 4,
+      "match": true,
+      "max_entry_steps": 2,
+      "steps": [
+        "truc_1089",
+        "digit_pow4",
+        "digit_pow4",
+        "truc_1089"
+      ]
+    },
+    {
+      "inputs": 90000,
+      "k": 5,
+      "match": true,
+      "max_entry_steps": 2,
+      "steps": [
+        "truc_1089",
+        "digit_pow4",
+        "digit_pow4",
+        "truc_1089"
+      ]
+    },
+    {
+      "inputs": 900,
+      "k": 3,
+      "match": true,
+      "max_entry_steps": 5,
+      "steps": [
+        "kaprekar_step",
+        "swap_ends"
+      ]
+    },
+    {
+      "inputs": 9000,
+      "k": 4,
+      "match": true,
+      "max_entry_steps": 7,
+      "steps": [
+        "kaprekar_step",
+        "swap_ends"
+      ]
+    },
+    {
+      "inputs": 90000,
+      "k": 5,
+      "match": true,
+      "max_entry_steps": 6,
+      "steps": [
+        "kaprekar_step",
+        "swap_ends"
+      ]
+    },
+    {
+      "inputs": 900,
+      "k": 3,
+      "match": true,
+      "max_entry_steps": 5,
+      "steps": [
+        "kaprekar_step",
+        "sort_asc",
+        "truc_1089",
+        "kaprekar_step"
+      ]
+    },
+    {
+      "inputs": 9000,
+      "k": 4,
+      "match": true,
+      "max_entry_steps": 5,
+      "steps": [
+        "kaprekar_step",
+        "sort_asc",
+        "truc_1089",
+        "kaprekar_step"
+      ]
+    },
+    {
+      "inputs": 90000,
+      "k": 5,
+      "match": true,
+      "max_entry_steps": 4,
+      "steps": [
+        "kaprekar_step",
+        "sort_asc",
+        "truc_1089",
+        "kaprekar_step"
+      ]
+    },
+    {
+      "exclude_repdigits": true,
+      "inputs": 8991,
+      "k": 4,
+      "match": true,
+      "max_entry_steps": 7,
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": null
+    },
+    {
+      "exclude_repdigits": true,
+      "inputs": 891,
+      "k": 3,
+      "match": true,
+      "max_entry_steps": 6,
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": 3
+    },
+    {
+      "exclude_repdigits": true,
+      "inputs": 8991,
+      "k": 4,
+      "match": true,
+      "max_entry_steps": 7,
+      "steps": [
+        "kaprekar_step"
+      ],
+      "width": 4
+    }
+  ],
+  "closed_finite_map_counterexample": {
+    "f": [
+      0,
+      0,
+      1
+    ],
+    "g": [
+      1,
+      2,
+      2
+    ],
+    "g_after_f": [
+      1,
+      1,
+      2
+    ]
+  },
+  "reference_method": "independent decimal strings, uncached first-repeat enumeration",
+  "reference_source_sha256": "a3e6fcc4f2b8dd5640a4a6ed7cc0a95480c637c7922f58323263a6384e7c75a6"
+}

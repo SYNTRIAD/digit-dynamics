@@ -1,46 +1,16 @@
 # Documentation
 
-This project provides documentation in multiple languages.
+The current technical documentation is in English. A [Dutch introduction](../README-NL.md) is also available.
 
-## Available Languages
+| Read | Purpose |
+|---|---|
+| [Semantics](semantics.md) | Exact maps, width conventions, zero handling and cycle identity. |
+| [Results](results.md) | Mathematical arguments and finite results with explicit scope. |
+| [Reproduction](reproducibility.md) | Install, test, rebuild data, verify independently and compile papers. |
+| [Methodology](methodology.md) | Factual AI provenance, evidence policy and limits. |
+| [Corrections](corrections.md) | Withdrawn or revised claims from the original release. |
+| [References](references.md) | Verified primary literature and related work. |
 
-- **[English](EN/)** - Primary documentation
-- **[Nederlands](NL/)** - Dutch documentation
+The [papers](../papers/README.md) contain the proofs and experimental note. The [review report](../review/REPORT.md), [claim register](../review/claims.json) and [execution plan](../review/PLAN.md) record the reassessment.
 
----
-
-## English Documentation
-
-- [Discovery Engines Documentation](EN/DISCOVERY_ENGINES_DOCUMENTATION.md) - Complete engine documentation
-- [Evolution from Scripts to Reasoning](EN/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md) - Development narrative
-- [Formal Verification Report](EN/FORMAL_VERIFICATION_REPORT.md) - GPU-accelerated verification results
-- [Limitations](EN/LIMITATIONS.md) - Known limitations and future work
-- [PV Methodology](EN/PV_METHODOLOGY.md) - P↔V methodology description
-- [What We Discovered](EN/WHAT_WE_DISCOVERED.md) - Key discovery: fixed-length projection
-- [Observations: Symbolic Dynamics Engine](EN/observations_symbolic_dynamics_engine.md) - Engine observations
-
----
-
-## Nederlandse Documentatie
-
-- [Discovery Engines Documentatie](NL/DISCOVERY_ENGINES_DOCUMENTATION.md) - Volledige engine documentatie
-- [Evolutie van Scripts tot Redeneren](NL/EVOLUTIE_VAN_SCRIPTS_TOT_REDENEREN.md) - Ontwikkelingsverhaal
-- [Formele Verificatie Rapport](NL/FORMAL_VERIFICATION_REPORT.md) - GPU-versnelde verificatie resultaten
-- [Beperkingen](NL/BEPERKINGEN.md) - Bekende beperkingen en toekomstig werk
-- [PV Methodologie](NL/PV_METHODOLOGIE.md) - P↔V methodologie beschrijving
-- [Wat We Ontdekten](NL/WAT_WE_ONTDEKTEN.md) - Kernontdekking: fixed-length projectie
-- [Observaties: Symbolic Dynamics Engine](NL/observaties_symbolic_dynamics_engine.md) - Engine observaties
-
----
-
-## Contributing
-
-Documentation improvements are welcome! Please ensure:
-- Technical accuracy
-- Clear explanations
-- Consistent formatting
-- Both EN and NL versions updated when applicable
-
----
-
-*SYNTRIAD Research — 2026*
+Earlier EN/NL technical copies, AI reflections and prototype code are preserved in the [historical snapshot](../archive/2026-11-18/README.md). Old documentation pages redirect here or to the relevant correction; they are not additional current manuals.

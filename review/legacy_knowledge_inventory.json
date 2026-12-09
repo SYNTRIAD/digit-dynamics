@@ -1,0 +1,798 @@
+[
+  {
+    "id": "DS024",
+    "line": 2814,
+    "statement": "1089×m is complement-closed for m=1..9: digits always form two complement pairs",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS025",
+    "line": 2832,
+    "statement": "Digit formula for 1089×m: digits = [m, m-1, 9-m, 9-(m-1)] for m=1..9",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS026",
+    "line": 2848,
+    "statement": "In base b: symmetric FPs of rev∘comp count (b-2)×b^(k-1) per 2k digits",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS027",
+    "line": 2867,
+    "statement": "In base b: complement-closed numbers have digit_sum = k×(b-1)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS028",
+    "line": 2881,
+    "statement": "In base b: factors (b-1) and (b+1) are dominant in complement-closed FPs",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS029",
+    "line": 2898,
+    "statement": "Kaprekar constant for 3-digit numbers in base 10 is 495 (not 1089)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS030",
+    "line": 2915,
+    "statement": "Algebraic FP condition for reverse: n is palindrome",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS031",
+    "line": 2929,
+    "statement": "Algebraic FP condition for sort_desc∘sort_asc: n has descending digits",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS032",
+    "line": 2945,
+    "statement": "Lyapunov function for pipelines with digit_sum as final operation: L(n) = digit_sum(n)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS033",
+    "line": 2959,
+    "statement": "Multi-base verification: formula (b-2)×b^(k-1) holds for b=8,10,12,16 (k=1)",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS034",
+    "line": 2983,
+    "statement": "PROOF: symmetric FP formula (b-2)×b^(k-1) holds for EVERY base b>=3",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-SYM"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS035",
+    "line": 3006,
+    "statement": "Complement-closed numbers in base b are divisible by (b-1)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS036",
+    "line": 3023,
+    "statement": "FP condition complement_9∘complement_9 = identity (provided d_1 <= 8)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS037",
+    "line": 3040,
+    "statement": "FP condition reverse∘reverse = identity (every n is FP, provided no trailing zeros)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS038",
+    "line": 3055,
+    "statement": "Lyapunov: digit_pow2(n) < n for n ≥ 1000 with ≤4 digits; convergence to {0,1,370,371,407}",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-DESCENT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS039",
+    "line": 3073,
+    "statement": "Kaprekar constant K_b = (b/2)(b²-1) for even b>=4: algebraically proven as FP of kaprekar_step",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-KAP3"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS040",
+    "line": 3092,
+    "statement": "1089 family is UNIVERSAL: in every base b>=3, (b-1)(b+1)²×m is CC for all m=1..b-1",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-MULTISET",
+      "A-SORTCOMP"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS041",
+    "line": 3121,
+    "statement": "Odd-length rev∘comp has NO FPs in even bases (incl. base 10)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-ODD"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS042",
+    "line": 3140,
+    "statement": "Lyapunov: digit_pow3(n) < n for all n ≥ 10^4 (5+ digits)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-DESCENT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS043",
+    "line": 3157,
+    "statement": "Lyapunov: digit_pow4(n) < n for all n ≥ 10^5 (6+ digits)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-DESCENT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS044",
+    "line": 3172,
+    "statement": "Lyapunov: digit_pow5(n) < n for all n ≥ 10^6 (7+ digits)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-DESCENT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS045",
+    "line": 3187,
+    "statement": "Lyapunov: digit_factorial_sum(n) < n for all n ≥ 10^7 (8+ digits)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-DESCENT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS046",
+    "line": 3526,
+    "statement": "Armstrong numbers (narcissistic) per k are FINITE (Lyapunov argument)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS047",
+    "line": 3543,
+    "statement": "Armstrong numbers k=3: exactly {153, 370, 371, 407}",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS048",
+    "line": 3557,
+    "statement": "Armstrong numbers k=4: exactly {1634, 8208, 9474}",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS049",
+    "line": 3570,
+    "statement": "Even bases: Kaprekar 3-digit FP is K_b = (b/2)(b²-1), unique",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS050",
+    "line": 3584,
+    "statement": "Odd bases: Kaprekar 3-digit sometimes has FPs, sometimes only cycles",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS051",
+    "line": 3598,
+    "statement": "New operations: digit_gcd, digit_xor, narcissistic_step added (22 ops total)",
+    "historical_label": "ProofLevel.AXIOM",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS052",
+    "line": 3608,
+    "statement": "Odd-length rev∘comp FPs DO exist in odd bases (b-1 even → (b-1)/2 ∈ ℤ)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-ODD"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS053",
+    "line": 4217,
+    "statement": "Longer pipelines (5+ ops) rarely produce NEW FPs compared to short pipelines",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS054",
+    "line": 4232,
+    "statement": "digit_sum is the best universal Lyapunov candidate (highest average decrease across all convergent pipelines)",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS055",
+    "line": 4246,
+    "statement": "Repunits R_k = (10^k-1)/9 are NEVER complement-closed FPs in base 10",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-REPUNIT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS056",
+    "line": 4260,
+    "statement": "(b-1)×R_k is ALWAYS a palindrome, but NEVER a CC FP (except k=1)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS057",
+    "line": 4275,
+    "statement": "Kaprekar 4-digit constant = 6174 in base 10, convergence in ≤7 steps",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-KAP4"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS058",
+    "line": 4289,
+    "statement": "Kaprekar 5-digit (base 10): NO unique FP, but cycles and multiple FPs possible",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS059",
+    "line": 4303,
+    "statement": "Cycle taxonomy: convergent pipelines have on average 1-3 unique attractors",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS060",
+    "line": 4317,
+    "statement": "Kaprekar 4-digit in base 8: FP = 3170_8 = 1656_10; base 12: FP = 8286_10",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS061",
+    "line": 5343,
+    "statement": "digit_sum is Lyapunov function for pipelines with exclusively ds-non-increasing operations",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-DSCLASSES",
+      "A-DS-PERIODIC",
+      "A-LYAP-CORRECT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS062",
+    "line": 5358,
+    "statement": "sort_desc FPs form an infinite family: numbers with non-increasing digits",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-SORTCOUNT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS063",
+    "line": 5372,
+    "statement": "Palindromes form an infinite FP family of reverse",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-PALCOUNT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS064",
+    "line": 5387,
+    "statement": "There exist at least 4 disjoint infinite FP families for digit-operation pipelines",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-DISJOINT"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS065",
+    "line": 5406,
+    "statement": "k_max(b) — the largest k for which Armstrong numbers in base b can exist",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-ARMSTRONG",
+      "A-BOUND"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS066",
+    "line": 5422,
+    "statement": "Kaprekar 6-digit (base 10): two FPs (549945, 631764) + cycles",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-KAP67"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS067",
+    "line": 5437,
+    "statement": "All Kaprekar FPs (d=3..6, base 10) are divisible by 9",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS068",
+    "line": 5452,
+    "statement": "Kaprekar FP count per digit length is NOT monotone: d=3->1, d=4->1, d=5->0, d=6->2, d=7->0",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-KAP67"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS069",
+    "line": 5473,
+    "statement": "Fifth infinite FP family: truc_1089 fixed points n_k = 110×(10^(k-3)-1) for k>=5",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-TRICK",
+      "A-UNIQUE"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS070",
+    "line": 5492,
+    "statement": "549945 palindrome explained: Kaprekar 6-digit FP with a-f=b-e forces digit symmetry",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-KAP-PAL"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS071",
+    "line": 5509,
+    "statement": "Armstrong counting: no closed form — Diophantine problem Σd_i^k = n",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [
+      "A-ARMSTRONG-COUNTS"
+    ],
+    "assessment": "Historical assertion; linked records assess specific components, not necessarily the whole original statement."
+  },
+  {
+    "id": "DS072",
+    "line": 5526,
+    "statement": "sort_desc∘comp FP counting: C(k/2+4, 4) for even k, 0 for odd k",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "NT001",
+    "line": 246,
+    "statement": "digit_sum(n) ≡ n (mod 9) for all n ∈ ℕ",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "NT002",
+    "line": 259,
+    "statement": "alternating_digit_sum(n) ≡ n (mod 11) for all n ∈ ℕ",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "NT003",
+    "line": 272,
+    "statement": "sort_desc(n) - sort_asc(n) ≡ 0 (mod 9)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "NT004",
+    "line": 286,
+    "statement": "truc_1089: For 3-digit n with d1 > d3: result = 1089",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "NT005",
+    "line": 300,
+    "statement": "1089 = 33² = 3² × 11². It is a perfect square of 3×11.",
+    "historical_label": "ProofLevel.AXIOM",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "NT006",
+    "line": 310,
+    "statement": "Well-ordering: every non-empty subset of ℕ has a least element",
+    "historical_label": "ProofLevel.AXIOM",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "NT007",
+    "line": 320,
+    "statement": "Pigeonhole: if f: A→B with |A| > |B|, some b has ≥2 preimages",
+    "historical_label": "ProofLevel.AXIOM",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "NT008",
+    "line": 330,
+    "statement": "In base 10: 9 and 11 are the fundamental modular resonances",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS001",
+    "line": 348,
+    "statement": "complement_9 flips digit_sum sign mod 9: s(comp(n)) ≡ -s(n) (mod 9)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS002",
+    "line": 361,
+    "statement": "Odd # of complement_9 steps in pipeline → FP ≡ 0 (mod 9)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS003",
+    "line": 376,
+    "statement": "reverse flips alternating digit_sum for even-length: A(rev(n)) = -A(n) for even k",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS004",
+    "line": 390,
+    "statement": "Odd # of sign-flipping ops (mod 11) → FP ≡ 0 (mod 11)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS005",
+    "line": 405,
+    "statement": "WEAK THEOREM: Kaprekar step OR odd complements → FP divisible by 9",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS006",
+    "line": 419,
+    "statement": "1089's digits {1,0,8,9} are closed under 9-complement: 1↔8, 0↔9",
+    "historical_label": "ProofLevel.AXIOM",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS007",
+    "line": 429,
+    "statement": "1089 × 9 = 9801 = reverse(1089)",
+    "historical_label": "ProofLevel.AXIOM",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS008",
+    "line": 439,
+    "statement": "Kaprekar step for 3-digit numbers always ≡ 0 (mod 99)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS009",
+    "line": 452,
+    "statement": "Finiteness+boundedness convergence: if f(n)<n for large n, orbits must cycle",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS010",
+    "line": 466,
+    "statement": "The universal FP-mod-9 theorem is FALSE: 1 is FP of many pipelines, 9∤1",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS011",
+    "line": 479,
+    "statement": "Complement-closed numbers must have even digit count",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS012",
+    "line": 493,
+    "statement": "Complement-closed digit_sum = 9 × number_of_complement_pairs",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS013",
+    "line": 506,
+    "statement": "All complement-closed FPs are divisible by 9 (H3 confirmed)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS014",
+    "line": 518,
+    "statement": "The 5 complement pairs in base 10: (0,9),(1,8),(2,7),(3,6),(4,5)",
+    "historical_label": "ProofLevel.AXIOM",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS015",
+    "line": 528,
+    "statement": "Observed complement-closed FP family (R2+R3): all 5 pairs represented",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS016",
+    "line": 541,
+    "statement": "Multiplicative relations: 1089×2^k series (1089,2178,4356,8712)",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS017",
+    "line": 555,
+    "statement": "Every 2-digit number with digit_sum=9 is FP of reverse∘complement",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS018",
+    "line": 571,
+    "statement": "2-digit complement-closed FPs of rev∘comp: {18,27,36,45,54,63,72,81} (8, not 9)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS019",
+    "line": 586,
+    "statement": "Digit multiset is invariant under reverse, sort_asc, sort_desc, rotate",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS020",
+    "line": 601,
+    "statement": "Infinite family: rev∘comp FPs for even length 2k, count = 8×10^(k-1)",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS021",
+    "line": 622,
+    "statement": "1089×m family: for m=1..9, all 1089×m are 4-digit complement-closed",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS022",
+    "line": 641,
+    "statement": "Two disjoint families of complement-closed FPs: symmetric and 1089-multiples",
+    "historical_label": "ProofLevel.EMPIRICAL",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "DS023",
+    "line": 659,
+    "statement": "Pipelines without growth ops (digit_pow_k, etc.) are automatically bounded",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "OP001",
+    "line": 678,
+    "statement": "digit_sum is strictly reducing for n ≥ 10",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "OP002",
+    "line": 692,
+    "statement": "digit_sum maps ℕ into {0, ..., 9*ceil(log10(n))}",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  },
+  {
+    "id": "OP003",
+    "line": 702,
+    "statement": "Composition of mod-k-preserving functions preserves mod k",
+    "historical_label": "ProofLevel.PROVEN",
+    "scope": "archived prototype statement; never used as an authoritative proof source",
+    "reviewed_component_claim_ids": [],
+    "assessment": "historical_unverified; not adopted as a current result"
+  }
+]

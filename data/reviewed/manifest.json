@@ -1,0 +1,19 @@
+{
+  "files": {
+    "basin_table.tex": "8487954cd161327be5ef7ec868ac88093deda386784818ecf2c25279b8ed7c78",
+    "composition_table.tex": "769bb5b5d08f2c86781bbb70a34406da81144589decdb84c363248e399d8906f",
+    "escape_table.tex": "5a167055569d06d5612519be84a8dd35a1e45c2f36dc2a10d81d598bbfb62d3d",
+    "experiments.json": "2398d711dc7d1e09a85b8bf0b46a7200148b3b377128ee1568239735f87a29a6",
+    "kaprekar_table.tex": "bdcdb8532eeba2491edbfec229cbda5e47b48edb14f408c1f1860f30b2f7ca20",
+    "mathematical_checks.json": "b5ac2c98d734b676ccaee5fb4e05af59245007f90b2b4299695c703c843b223e"
+  },
+  "schema_version": "3.0",
+  "source_sha256": {
+    "scripts/reproduce.py": "1e77b5d6b0cb4fd1a21677b315f749bb481dbd710c9de7f5bb164a83e9bbb6ef",
+    "src/digit_dynamics/__init__.py": "9f91ce0fbbfe82df025f5e6eb29b49e03eb3b71b26273cc0936e875e307d75e2",
+    "src/digit_dynamics/dynamics.py": "81634ddd269844d1b9be8a11dd9cfed239d880182fd99ac762f2d16bc6c6027f",
+    "src/digit_dynamics/mathematics.py": "9a7b8853f579c5e34be79ed4f168c11e90521c54595b5d93ce3bdb13d9d511a6",
+    "src/digit_dynamics/operations.py": "2543dd00c79db953ab85ffe965c6763d47686d6f66331411f7f710ac96573d25",
+    "src/digit_dynamics/partitions.py": "f4197af38bedf8232dbc2426dcb944124a30b7e4bf8f83c105d3ffe88112d9b6"
+  }
+}

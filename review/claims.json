@@ -1,0 +1,704 @@
+{
+  "schema_version": "1.0",
+  "review_date": "2026-11-18",
+  "scope": "All substantive main claims of the two original papers and central README/method narrative. The full prototype KB is inventoried separately with component cross-references; unadopted statements remain historical assertions.",
+  "claims": [
+    {
+      "id": "A-SYM",
+      "original_statement": "DS034: reverse-complement even-length count (b-2)b^(h-1)",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain with explicit variable-width convention",
+      "evidence": "paper_A.tex:thm:symmetric; tests/test_mathematics.py",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=3",
+        "digits": "2h, h>=1",
+        "map": "reverse after natural-width complement",
+        "zero_policy": "leading zeros discarded"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-ODD",
+      "original_statement": "DS041/DS052: odd-length reverse-complement parity",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain; state single-digit case separately",
+      "evidence": "paper_A.tex:prop:odd",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=3",
+        "digits": "odd"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-MULTISET",
+      "original_statement": "DS040: A_b m digit formula and complement closure",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain only the digit formula and multiset invariance",
+      "evidence": "paper_A.tex:prop:multiset",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=3",
+        "m": "1..b-1",
+        "A_b": "(b-1)(b+1)^2"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-SORTCOMP",
+      "original_statement": "DS040: A_b m is therefore a fixed point of sort after complement",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "withdraw conclusion; distinguish multiset invariance from equality",
+      "evidence": "1089 -> complement 8910 -> descending sort 9810; ascending sort 189",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-DISJOINT",
+      "original_statement": "DS064: four pairwise disjoint infinite families",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "withdraw classification and propagated five-family claim",
+      "evidence": "81 in reverse-complement and descending-sort; 11 in palindrome and descending-sort; m=1..9 is finite",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-SORTCOUNT",
+      "original_statement": "DS062: descending-sort count binomial(k+b-1,k)-1",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain as elementary baseline; correct erroneous k=1 numerical example",
+      "evidence": "paper_A.tex:prop:elementary",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=2",
+        "digits": "k>=1"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-PALCOUNT",
+      "original_statement": "DS063: palindrome count (b-1)b^floor((k-1)/2)",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain as elementary baseline",
+      "evidence": "paper_A.tex:prop:elementary",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=2",
+        "digits": "k>=1"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-REV-IDEMPOTENT",
+      "original_statement": "Reversal is an idempotent projection",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "replace by involution qualified by width/trailing zeros",
+      "evidence": "reverse(12)=21; reverse(reverse(12))=12",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-TRICK",
+      "original_statement": "DS069: decimal family 110(10^(k-3)-1) is fixed under T",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain family; describe A393794 as a formula-defined subfamily",
+      "evidence": "paper_A.tex:thm:family; data/reviewed/mathematical_checks.json",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": 10,
+        "digits": "k>=5",
+        "map": "unpadded T"
+      },
+      "dependencies": [],
+      "sources": [
+        "OEIS-A393794",
+        "OEIS-A001232"
+      ]
+    },
+    {
+      "id": "A-GENERAL",
+      "original_statement": "Generalization of the formula family to other bases",
+      "original_source": "review/2026-reassessment",
+      "status": "proved",
+      "decision": "add b(b+1)(b^(k-3)-1), without priority claim",
+      "evidence": "paper_A.tex:thm:family",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=3",
+        "digits": "k>=5"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-DISJOINT-TRICK",
+      "original_statement": "The formula family is disjoint from the listed decimal elementary sets",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain only literal separation from palindrome, descending-sort, natural reverse-complement and the finite four-digit set; no five-disjoint-families classification",
+      "evidence": "paper_A.tex:rem:separation",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": 10,
+        "digits": "k>=5"
+      },
+      "dependencies": [
+        "A-TRICK"
+      ],
+      "sources": []
+    },
+    {
+      "id": "A-UNIQUE",
+      "original_statement": "Formula term is conjectured unique at each k>=5",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "withdraw conjecture; expose counterexamples at every k>=9",
+      "evidence": "T(108910890)=108910890; T(109999890)=109999890; general concatenation construction in paper_A.tex:cor:nonunique",
+      "proof_basis": null,
+      "scope": {
+        "base": 10,
+        "digits": "counterexamples for all k>=9"
+      },
+      "dependencies": [],
+      "sources": [
+        "OEIS-A001232",
+        "OEIS-A393794"
+      ]
+    },
+    {
+      "id": "A-REVERSE-LIFT",
+      "original_statement": "Reverse multiples provide further T fixed points",
+      "original_source": "review/2026-reassessment",
+      "status": "proved",
+      "decision": "add bridge and infinitely many counterexamples to uniqueness",
+      "evidence": "paper_A.tex:prop:lift and cor:nonunique",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=3",
+        "condition": "reverse(x)=(b-1)x"
+      },
+      "dependencies": [],
+      "sources": [
+        "Sloane2014",
+        "Kendrick2015",
+        "OEIS-A001232"
+      ]
+    },
+    {
+      "id": "A-A001232-INDEX",
+      "original_statement": "b_m=11(10^m-1) starts at m=1 with 1089 and n_k=10 b_(k-4)",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "correct to m>=2, n_k=10 b_(k-3)",
+      "evidence": "m=1 gives 99, not 1089; k=5 requires m=2",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": [
+        "OEIS-A001232"
+      ]
+    },
+    {
+      "id": "A-KAP3",
+      "original_statement": "DS039: even-base three-digit nonzero Kaprekar fixed point",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain elementary fixed-point identity, with explicit digit calculation; remove unexplained uniqueness proof",
+      "evidence": "paper_A.tex:prop:kap3",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "even b>=4",
+        "K": "(b/2)(b^2-1)"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-KAP4",
+      "original_statement": "DS057: all non-repdigit four-digit starts reach 6174 within seven steps",
+      "original_source": "papers/paper_A.tex",
+      "status": "checked_finite_domain",
+      "decision": "retain under fixed width only; check exact maximum entry distance separately",
+      "evidence": "data/reviewed/experiments.json:kaprekar_fixed_k4; review/direct_verification.json",
+      "proof_basis": null,
+      "scope": {
+        "base": 10,
+        "input": "1000..9999 excluding repdigits",
+        "width": 4
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-KAP67",
+      "original_statement": "DS066/DS068: decimal positive fixed-point sets at lengths 3..7",
+      "original_source": "papers/paper_A.tex",
+      "status": "checked_finite_domain",
+      "decision": "retain complete multiset search; remove first-ever priority claim",
+      "evidence": "data/reviewed/mathematical_checks.json",
+      "proof_basis": null,
+      "scope": {
+        "base": 10,
+        "digits": "3..7",
+        "coverage": "all digit multisets and image candidates"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-KAP-PAL",
+      "original_statement": "DS070: 549945 is palindromic while 631764 is not",
+      "original_source": "papers/paper_A.tex",
+      "status": "checked_finite_domain",
+      "decision": "retain direct identities; replace broad coefficient symmetry explanation by explicit evaluation",
+      "evidence": "K(549945)=549945; K(631764)=631764; complete six-digit multiset search",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-KAP-NOVEL",
+      "original_statement": "First exhaustive seven-digit Kaprekar analysis; no structural count theory known",
+      "original_source": "papers/paper_A.tex",
+      "status": "unresolved",
+      "decision": "remove priority and literature-exhaustiveness claims; discuss established Kaprekar literature",
+      "evidence": "No comprehensive priority proof; primary literature in sources.json",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": [
+        "Kay2022",
+        "Chen2026"
+      ]
+    },
+    {
+      "id": "A-ARMSTRONG",
+      "original_statement": "DS065: necessary size inequality equals the largest actual Armstrong digit length",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "replace equality of actual existence by necessary upper bound B(b)",
+      "evidence": "In base 2 the inequality permits k=2, but neither 10_2 nor 11_2 is narcissistic; paper_A.tex:prop:bound",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-BOUND",
+      "original_statement": "Necessary feasibility bound B(10)=60, general finite upper bound",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain as an elementary bound, without tightness claim",
+      "evidence": "paper_A.tex:prop:bound; exact integer checks in mathematical_checks.json",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=2",
+        "condition": "k(b-1)^k >= b^(k-1)"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-BOUND-README",
+      "original_statement": "README logarithmic Armstrong upper bound",
+      "original_source": "README.md",
+      "status": "refuted",
+      "decision": "remove invalid formula",
+      "evidence": "The printed bound gives 11 in base ten; 4338281769391370 is a 16-digit narcissistic number",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-ARMSTRONG-COUNTS",
+      "original_statement": "DS071: no closed form exists and no statistical correlation",
+      "original_source": "papers/paper_A.tex",
+      "status": "historical_unverified",
+      "decision": "remove nonexistence and unsupported correlation claims; preserve historical counts only",
+      "evidence": "A finite observed irregular sequence does not establish nonexistence of a formula",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-DSCLASSES",
+      "original_statement": "DS061: listed operations satisfy the strict digitsum-contractive definition",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "remove class labels from runtime and repair statement to global nonincrease on an invariant state space",
+      "evidence": "digit_sum(10^20+1)=2=ds(2); digit_pow4(2)=16 has larger digit sum; paper_A.tex:prop:lyapunov",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-DS-PERIODIC",
+      "original_statement": "Nonincrease of digit sum alone forces eventual periodicity",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "require a finite forward-invariant state space for periodicity",
+      "evidence": "n -> 10n has constant digit sum and nonperiodic positive trajectories",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-EXPANSIVE-COMPOSE",
+      "original_statement": "Any pipeline containing an expansive operation fails digitsum monotonicity",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "withdraw universal exclusion",
+      "evidence": "Fixed-width complement composed with itself is identity despite each complement increasing digit sum on some states",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-LYAP-CORRECT",
+      "original_statement": "Global digitsum-nonincreasing maps compose; finite invariant domains are eventually periodic",
+      "original_source": "review/2026-reassessment",
+      "status": "proved",
+      "decision": "retain corrected sufficient condition",
+      "evidence": "paper_A.tex:prop:lyapunov",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "hypotheses": "each component nonincreasing on a common forward-invariant space; finite space for periodicity"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-REPUNIT",
+      "original_statement": "DS055: repunits excluded for every b>=3",
+      "original_source": "papers/paper_A.tex",
+      "status": "refuted",
+      "decision": "correct: excluded for b>=4, fixed for b=3",
+      "evidence": "111_3 is unchanged by complement and reversal; paper_A.tex:prop:repunit",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-DESCENT",
+      "original_statement": "DS038--DS045: digit-power and factorial maps decrease the integer above thresholds",
+      "original_source": "papers/paper_A.tex",
+      "status": "proved",
+      "decision": "retain size bounds as sufficient conditions; no one-step entry or universal fixed-point convergence claim",
+      "evidence": "paper_A.tex:prop:descent",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": 10,
+        "powers": "2..5",
+        "thresholds": "1000,10000,100000,1000000; factorial 10000000"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-DEF",
+      "original_statement": "Escape fraction and basin entropy as descriptors",
+      "original_source": "papers/paper_B.tex",
+      "status": "definition",
+      "decision": "retain as largest-basin fraction and Shannon entropy under a specified input measure; no newness claim",
+      "evidence": "paper_B.tex:sec:definitions",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": [
+        "Dahl2026"
+      ]
+    },
+    {
+      "id": "B-COMPOSE",
+      "original_statement": "Escape fractions add under pipeline concatenation with basin reachability",
+      "original_source": "papers/paper_B.tex",
+      "status": "refuted",
+      "decision": "withdraw lemma and explanatory corollary; include closed finite-map and actual digit-map counterexamples",
+      "evidence": "paper_B.tex:sec:counterexample; experiments.json:composition_g_after_f_k5",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-ONE-STEP",
+      "original_statement": "Digit-power integer descent forces bounded-region entry within one step",
+      "original_source": "papers/paper_B.tex",
+      "status": "refuted",
+      "decision": "replace with eventual boundedness and sufficient thresholds",
+      "evidence": "digit_pow2(99999999999999999999)=1620>1000",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-GPU-TABLE",
+      "original_statement": "Historical target fixed-point basin counts for the four displayed pipelines",
+      "original_source": "papers/paper_B.tex",
+      "status": "checked_finite_domain",
+      "decision": "reproduce exact counts via weighted partitions; retain first two counts, replace cycle/entropy accounting",
+      "evidence": "data/reviewed/basin_table.tex, experiments.json and review/historical_comparison.json",
+      "proof_basis": null,
+      "scope": {
+        "base": 10,
+        "range": "1000..9999999 for first two, 1000..999999 for other two",
+        "width": "variable",
+        "method": "exact partitions, no new GPU claim"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-HASHES",
+      "original_statement": "Appendix hashes verify the displayed millions-input table",
+      "original_source": "papers/paper_B.tex",
+      "status": "refuted",
+      "decision": "replace with manifest tied to actual domains and code",
+      "evidence": "Historical c011b908c54b29d8 records 8991 inputs and 0.939383828273 in data/paper_b_hashes.json",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-DICHOTOMY",
+      "original_statement": "Contractive + mixing gives a sharp universal dichotomy",
+      "original_source": "papers/paper_B.tex",
+      "status": "refuted",
+      "decision": "withdraw general rule and misclassification of powers; report pipeline-specific counts",
+      "evidence": "Wrong contractivity examples; aggregate Q4->T entropy is 0.214111 bits, above the claimed 0.2 bound",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-PURE-POWER",
+      "original_statement": "Pure digit powers have a single basin with zero entropy",
+      "original_source": "papers/paper_B.tex",
+      "status": "refuted",
+      "decision": "withdraw",
+      "evidence": "digit_pow2 fixes 1 and has the distinct cycle 4,16,37,58,89,145,42,20",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-PERM-ENTROPY",
+      "original_statement": "Entropy undefined for reverse and sort, both described as permutations",
+      "original_source": "papers/paper_B.tex",
+      "status": "refuted",
+      "decision": "use the same finite-input basin definition for all maps; distinguish sorting from bijective digit permutation",
+      "evidence": "reverse on 10..99 has 54 cycle attractors and well-defined entropy; sorting is many-to-one",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-C1",
+      "original_statement": "Entropy monotonicity under ds-contractive postcomposition",
+      "original_source": "papers/paper_B.tex",
+      "status": "unresolved",
+      "decision": "remove as supported conjecture; recorded power-map examples are outside the defined class and evidence is not supplied",
+      "evidence": "Historical 50-run evidence not traced to data; postcomposition changes dynamics",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-C2",
+      "original_statement": "Escape fraction for T->Q4 tends to zero as digit length grows",
+      "original_source": "papers/paper_B.tex",
+      "status": "conjectured",
+      "decision": "retain only as an unproved historical question; replace claimed monotone evidence by exact k=3..7 values",
+      "evidence": "data/reviewed/experiments.json:trick_then_dp4_k3..k7",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "B-C3",
+      "original_statement": "Generic attractor count grows sublinearly, supported by k^1.5",
+      "original_source": "papers/paper_B.tex",
+      "status": "unresolved",
+      "decision": "withdraw vague generic statement and inconsistent support; no replacement asymptotic assertion",
+      "evidence": "k^1.5 is superlinear; no defined generic measure or asymptotic proof",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-PROOFS",
+      "original_statement": "9 proven theorems; 12/12 formal proofs; independent verification",
+      "original_source": "README.md",
+      "status": "refuted",
+      "decision": "remove aggregate assurance; enumerate revised proof obligations and finite checks",
+      "evidence": "Refuted statements existed despite labels; no Lean/Coq proof bundle supplied",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-AUTONOMY",
+      "original_statement": "The historical deterministic engine learned to reason autonomously",
+      "original_source": "docs/EN/EVOLUTION_FROM_SCRIPTS_TO_REASONING.md",
+      "status": "historical_unverified",
+      "decision": "describe software behavior and AI-assisted development factually; archive cognitive assessments",
+      "evidence": "Named classes and hard-coded proof flags are not evidence of learned reasoning",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-EFFICIENCY",
+      "original_statement": "Approximately fourfold speedup from P-V methodology",
+      "original_source": "docs/EN/PV_METHODOLOGY.md",
+      "status": "historical_unverified",
+      "decision": "remove from current claims; describe absent matched-budget comparison",
+      "evidence": "Counterfactual 300h/72h estimate, no measured baseline or ablation",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-PV-CYCLES",
+      "original_statement": "Six measurable P-V cycles and H(s) evolution",
+      "original_source": "docs/EN/PV_METHODOLOGY.md",
+      "status": "historical_unverified",
+      "decision": "retain as historical interpretation only; do not present retrospective scores as raw measurements",
+      "evidence": "No per-version component counts establishing the stated H(s) values",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-AUDIT",
+      "original_statement": "AI audits establish publication readiness with calibrated confidence",
+      "original_source": "EN/docs/ADVERSARIAL_AUDIT_REPORT.md",
+      "status": "refuted",
+      "decision": "archive assessments; remove readiness/confidence endorsements",
+      "evidence": "Audits missed explicit counterexamples and unsupported proof labels",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-HASH",
+      "original_statement": "Hash chain or HMAC certificate proves mathematical correctness",
+      "original_source": "ARCHITECTURE.md",
+      "status": "refuted",
+      "decision": "state integrity/provenance scope; use source and exact-result hashes",
+      "evidence": "A repeatable computation and an intact log may still encode incorrect semantics",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-PROJECTION",
+      "original_statement": "Padding after every operation is the current engine semantics",
+      "original_source": "docs/EN/WHAT_WE_DISCOVERED.md",
+      "status": "refuted",
+      "decision": "document fixed-width and variable-width maps separately",
+      "evidence": "Historical pipeline ds->reverse sends 10 to 1; fixed width sends 10 to 10",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-PROJECTED-COUNT",
+      "original_statement": "Fixed-width ds->reverse has b-1 positive fixed points",
+      "original_source": "docs/EN/WHAT_WE_DISCOVERED.md",
+      "status": "proved",
+      "decision": "retain with proof on strings of width k",
+      "evidence": "paper_A.tex:thm:projection",
+      "proof_basis": "mathematical_argument",
+      "scope": {
+        "base": "b>=2",
+        "width": "k>=1",
+        "domain": "0<=n<b^k; positive fixed points counted"
+      },
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-OEIS",
+      "original_statement": "Five approved OEIS entries and one in review; all validate the same method",
+      "original_source": "README.md",
+      "status": "refuted",
+      "decision": "date the listed contributions; A395029 approved; distinguish direct digit result, later AXIOM work and annotation",
+      "evidence": "review/oeis.json; OEIS contributions do not measure comparative method efficacy",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "M-REPRO",
+      "original_statement": "Documented install/test/reproduce commands work from checkout",
+      "original_source": "README.md",
+      "status": "refuted",
+      "decision": "replace with tested package installation and deterministic scripts",
+      "evidence": "Original commands failed module imports; review/validation.json records repaired route",
+      "proof_basis": null,
+      "scope": {},
+      "dependencies": [],
+      "sources": []
+    },
+    {
+      "id": "A-TRICK-CC-PROOF",
+      "original_statement": "The formula family has a non-complement-closed multiset, proving separation",
+      "original_source": "papers/paper_A.tex: proof DS069",
+      "status": "refuted",
+      "decision": "Use the first/last digit constraint for separation from natural reverse-complement fixed points.",
+      "evidence": "109890 has multiset {0,0,1,8,9,9}, which is complement-closed.",
+      "proof_basis": null,
+      "scope": {
+        "base": 10,
+        "length": 6
+      },
+      "dependencies": [],
+      "sources": []
+    }
+  ]
+}

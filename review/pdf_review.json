@@ -1,0 +1,34 @@
+[
+  {
+    "file": "papers/paper_A.pdf",
+    "pages": 4,
+    "author": "Remco Havenaar",
+    "title": "Fixed Points of Digit Maps: Explicit Width Conventions and Reverse-Multiple Families",
+    "sha256": "d62bc2d36f950f343e14ad2c0639ea3e250479c3c58e66a220e6ab41771710f8",
+    "visual_review": "all pages rendered at 1600 pixels and inspected; no clipped text, overlaps, broken references or missing glyphs observed",
+    "rendering": "Poppler pdftoppm; A-1..A-4 and B-1..B-4",
+    "source_sha256": "63a113ea838b697d7305fd97cf736035ea2be23ab2490469dfed4bc08268b740",
+    "table_sha256": {
+      "basin_table.tex": "8487954cd161327be5ef7ec868ac88093deda386784818ecf2c25279b8ed7c78",
+      "composition_table.tex": "769bb5b5d08f2c86781bbb70a34406da81144589decdb84c363248e399d8906f",
+      "escape_table.tex": "5a167055569d06d5612519be84a8dd35a1e45c2f36dc2a10d81d598bbfb62d3d",
+      "kaprekar_table.tex": "bdcdb8532eeba2491edbfec229cbda5e47b48edb14f408c1f1860f30b2f7ca20"
+    }
+  },
+  {
+    "file": "papers/paper_B.pdf",
+    "pages": 4,
+    "author": "Remco Havenaar",
+    "title": "Attractor Basins of Digit Pipelines: Corrected Definitions and Exact Finite-Domain Counts",
+    "sha256": "a7f7ee85ac7cc11b79b738fed6f8ceb682d16fc04086ecf0520da7805abd5ecb",
+    "visual_review": "all pages rendered at 1600 pixels and inspected; no clipped text, overlaps, broken references or missing glyphs observed",
+    "rendering": "Poppler pdftoppm; A-1..A-4 and B-1..B-4",
+    "source_sha256": "9b7d09dd4cf65da28c457abae8737d8a6a07a99f1dc7e49176c022aa28170a37",
+    "table_sha256": {
+      "basin_table.tex": "8487954cd161327be5ef7ec868ac88093deda386784818ecf2c25279b8ed7c78",
+      "composition_table.tex": "769bb5b5d08f2c86781bbb70a34406da81144589decdb84c363248e399d8906f",
+      "escape_table.tex": "5a167055569d06d5612519be84a8dd35a1e45c2f36dc2a10d81d598bbfb62d3d",
+      "kaprekar_table.tex": "bdcdb8532eeba2491edbfec229cbda5e47b48edb14f408c1f1860f30b2f7ca20"
+    }
+  }
+]

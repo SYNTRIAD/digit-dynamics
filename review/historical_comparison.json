@@ -1,0 +1,38 @@
+[
+  {
+    "pipeline_id": "dp4_then_trick",
+    "target_fixed_point": 99099,
+    "lower_inclusive": 1000,
+    "upper_exclusive": 10000000,
+    "historical_count": 9658952,
+    "reviewed_count": 9658952,
+    "match": true
+  },
+  {
+    "pipeline_id": "trick_then_dp4",
+    "target_fixed_point": 26244,
+    "lower_inclusive": 1000,
+    "upper_exclusive": 10000000,
+    "historical_count": 9967731,
+    "reviewed_count": 9967731,
+    "match": true
+  },
+  {
+    "pipeline_id": "kap_then_swap",
+    "target_fixed_point": 4176,
+    "lower_inclusive": 1000,
+    "upper_exclusive": 1000000,
+    "historical_count": 8923,
+    "reviewed_count": 8923,
+    "match": true
+  },
+  {
+    "pipeline_id": "kap_sort_trick_kap",
+    "target_fixed_point": 99962001,
+    "lower_inclusive": 1000,
+    "upper_exclusive": 1000000,
+    "historical_count": 998718,
+    "reviewed_count": 998718,
+    "match": true
+  }
+]

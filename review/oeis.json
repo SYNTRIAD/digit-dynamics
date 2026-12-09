@@ -1,0 +1,75 @@
+{
+  "scope": "The six entries listed by the original README; not a complete author search. Approval is not mathematical peer review of either paper or a method-effectiveness measure.",
+  "entries": [
+    {
+      "id": "A393794",
+      "type": "formula-defined digit family",
+      "offset": "1,1",
+      "contribution": "Entry credited to Remco Havenaar, 2026-02-27",
+      "status": "approved",
+      "scope": "direct digit-dynamics result",
+      "correction": "Formula remains fixed; uniqueness conjecture refuted by 108910890. Entry does not enumerate all fixed points.",
+      "external_disproof": "Jingwen Fan, 2026-11-29, independent disproof with the same counterexample and family; doi:10.5281/zenodo.24647793",
+      "pending_edit": "OEIS draft of 2026-11-29: name replaced by the formula, uniqueness comment restricted to n = 1..4, example 108910890 and a link to Fan added. On 2026-11-29 an editor returned it to editing status, asking that the Fan link precede the Havenaar link. Not published as of 2026-12-09.",
+      "url": "https://oeis.org/A393794",
+      "checked": "2026-12-09",
+      "access_note": "Primary page or indexed primary content; some direct requests returned HTTP 403."
+    },
+    {
+      "id": "A203648",
+      "type": "annotation of existing sequence",
+      "offset": "1,2",
+      "contribution": "2026-03-13 explanation/generalization; trefoil-coloring interpretation already noted by Tsuyoshi Miezaki in 2022",
+      "status": "approved",
+      "scope": "later knot-theory work; no new-sequence authorship claimed",
+      "url": "https://oeis.org/A203648",
+      "checked": "2026-11-18",
+      "access_note": "Primary page or indexed primary content; some direct requests returned HTTP 403."
+    },
+    {
+      "id": "A394222",
+      "type": "new sequence entry",
+      "offset": "1,2",
+      "contribution": "Entry credited to Remco Havenaar, 2026-03-13; n*gcd(5,n)",
+      "status": "approved",
+      "scope": "later knot-theory/AXIOM work",
+      "url": "https://oeis.org/A394222",
+      "checked": "2026-11-18",
+      "access_note": "Primary page or indexed primary content; some direct requests returned HTTP 403."
+    },
+    {
+      "id": "A394223",
+      "type": "new sequence entry",
+      "offset": "1,2",
+      "contribution": "Entry credited to Remco Havenaar, 2026-03-13; n*gcd(7,n)",
+      "status": "approved",
+      "scope": "later knot-theory/AXIOM work",
+      "url": "https://oeis.org/A394223",
+      "checked": "2026-11-18",
+      "access_note": "Primary page or indexed primary content; some direct requests returned HTTP 403."
+    },
+    {
+      "id": "A395933",
+      "type": "new sequence entry",
+      "offset": "1,1",
+      "contribution": "Entry credited to Remco Havenaar, 2026-05-10; longest-run radius-2 rule on cycles",
+      "status": "listed; approval reported in original README",
+      "scope": "later cellular-automata/AXIOM work",
+      "access_note": "Primary indexed content retrieved; terminal status not visible in current excerpt, so approval is not independently re-certified here.",
+      "url": "https://oeis.org/A395933",
+      "checked": "2026-11-18"
+    },
+    {
+      "id": "A395029",
+      "type": "new sequence entry",
+      "offset": "2,1",
+      "contribution": "Entry credited to Remco Havenaar, 2026-05-08; majority fixed points on ladders",
+      "status": "approved",
+      "scope": "later cellular-automata/AXIOM work",
+      "correction": "Original README still reported in review.",
+      "url": "https://oeis.org/A395029",
+      "checked": "2026-11-18",
+      "access_note": "Primary page or indexed primary content; some direct requests returned HTTP 403."
+    }
+  ]
+}
