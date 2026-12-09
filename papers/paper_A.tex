@@ -13,10 +13,10 @@
 \title[Width conventions and digit-map fixed points]{Fixed Points of Digit Maps:\\Explicit Width Conventions and Reverse-Multiple Families}
 \author{Remco Havenaar}
 \address{SYNTRIAD Research, The Netherlands}
-\date{18 November 2026; revised research note}
+\date{18 November 2026; revised 9 December 2026}
 \subjclass[2020]{11A63, 37P99, 05A15}
 \keywords{digit maps, fixed points, reverse multiples, Kaprekar map, reproducibility}
-\hypersetup{pdftitle={Fixed Points of Digit Maps: Explicit Width Conventions and Reverse-Multiple Families},pdfauthor={Remco Havenaar},pdfsubject={Revised research, 18 November 2026}}
+\hypersetup{pdftitle={Fixed Points of Digit Maps: Explicit Width Conventions and Reverse-Multiple Families},pdfauthor={Remco Havenaar},pdfsubject={Revised research, 18 November 2026; revised 9 December 2026}}
 \begin{document}
 \begin{abstract}
 We distinguish natural-width integer digit maps from maps on fixed-width digit strings and give explicit proofs for selected fixed-point constructions. For the unpadded map $T_b(n)=|n-\rev_b(n)|+\rev_b(|n-\rev_b(n)|)$, reverse multiples satisfying $\rev_b(x)=(b-1)x$ give fixed points $bx$. This yields the formula family $b(b+1)(b^{k-3}-1)$ for $b\geq3$, $k\geq5$, and additional fixed points at every length $k\geq9$. In particular, the decimal uniqueness conjecture associated with OEIS A393794 is false. We also state width-dependent reverse-complement counts, a fixed-width digit-sum/reversal result, and corrected elementary bounds. The note supersedes the earlier five-disjoint-families presentation. It makes no completeness or priority claim for the full fixed-point set.
@@ -74,7 +74,7 @@ For example, $x=10891089$ satisfies $9x=98019801=\rev_{10}(x)$, and
 \[
 T_{10}(108910890)=10891089+98019801=108910890.
 \]
-The formula term at the same length is $109999890$. Thus the all-length uniqueness conjecture in the earlier manuscript and A393794 comments is refuted. The formula and its fixed-point proof remain valid. This revision does not assert that the lift accounts for every positive fixed point of $T_b$.
+The formula term at the same length is $109999890$. Thus the all-length uniqueness conjecture in the earlier manuscript and A393794 comments is refuted. Jingwen Fan independently found the counterexample $108910890$, the decimal family $M_{10,g}=10890(10^{g+4}+1)$, and the base-ten case of Proposition~\ref{prop:lift}, with an exhaustive search below $10^9$ and a Lean~4 proof~\cite{Fan2026}. The formula and its fixed-point proof remain valid. This revision does not assert that the lift accounts for every positive fixed point of $T_b$.
 
 \begin{remark}[Literal separation]\label{rem:separation}
 In base ten, $N_{10,k}$ begins with $1$ and ends with $0$. It is not a palindrome, its digits are not non-increasing, and its first and last digits do not sum to $9$, excluding natural reverse-complement fixed points. For $k\geq5$ it is outside the finite four-digit set $\{1089m:1\leq m\leq9\}$. This does not make that finite set infinite or make the other sets pairwise disjoint. The multiset of $109890$ \emph{is} complement-closed; the earlier proof's blanket assertion to the contrary was false.
@@ -173,7 +173,8 @@ The repository supplies executable definitions, a correction register, an indepe
 \bibitem{Kay2022} A. Kay and K. Downes-Ward, \emph{Fixed Points and Cycles of the Kaprekar Transformation: 1. Odd Bases}, Journal of Integer Sequences \textbf{25} (2022), Article 22.6.7. \url{https://cs.uwaterloo.ca/journals/JIS/VOL25/Kay/kay5.html}.
 \bibitem{Chen2026} E. Chen, K. Ono, R. E. Schwartz and D. S. Thakur, \emph{Four-digit Kaprekar dynamics in odd bases}, arXiv:2606.20439v3 (2026). \url{https://arxiv.org/abs/2606.20439}.
 \bibitem{OEIS1232} OEIS Foundation, \emph{A001232: Numbers $n>0$ with $9n=\rev_{10}(n)$}. \url{https://oeis.org/A001232}.
-\bibitem{OEIS393794} R. Havenaar, \emph{OEIS A393794}, formula family and historical uniqueness conjecture; consulted 18 November 2026. \url{https://oeis.org/A393794}.
+\bibitem{Fan2026} J. Fan, \emph{Disproof of the 1089-trick fixed-point uniqueness conjecture}, Zenodo, November 2026. \url{https://doi.org/10.5281/zenodo.24647793}.
+\bibitem{OEIS393794} R. Havenaar, \emph{OEIS A393794}, formula family and historical uniqueness conjecture; consulted 9 December 2026, correction pending. \url{https://oeis.org/A393794}.
 \bibitem{OEIS5188} OEIS Foundation, \emph{A005188: Narcissistic numbers}. \url{https://oeis.org/A005188}.
 \bibitem{OEIS99009} OEIS Foundation, \emph{A099009: Fixed points of the Kaprekar mapping}. \url{https://oeis.org/A099009}.
 \bibitem{PaperB} R. Havenaar, \emph{Attractor Basins of Digit Pipelines: Corrected Definitions and Exact Finite-Domain Counts}, technical note, revised 18 November 2026. \url{https://github.com/SYNTRIAD/digit-dynamics}.

@@ -4,10 +4,10 @@
     "pages": 4,
     "author": "Remco Havenaar",
     "title": "Fixed Points of Digit Maps: Explicit Width Conventions and Reverse-Multiple Families",
-    "sha256": "d62bc2d36f950f343e14ad2c0639ea3e250479c3c58e66a220e6ab41771710f8",
+    "sha256": "f703ea6e922d2d75e5629ccb60a4e331fd93032321b0e441e6cd6e518a5adf02",
     "visual_review": "all pages rendered at 1600 pixels and inspected; no clipped text, overlaps, broken references or missing glyphs observed",
-    "rendering": "Poppler pdftoppm; A-1..A-4 and B-1..B-4",
-    "source_sha256": "63a113ea838b697d7305fd97cf736035ea2be23ab2490469dfed4bc08268b740",
+    "rendering": "Poppler pdftoppm; A-1..A-4 and B-1..B-4. Paper A rebuilt on 2026-12-09 with TeX Live 2026 (texlive/texlive:latest-small) after adding the Fan citation; pages A-1..A-4 re-rendered at 110 dpi and inspected",
+    "source_sha256": "89d07bafea6a2b92ab130835ad621b95a8c2f233f90464b033a4d9c5f0c590ca",
     "table_sha256": {
       "basin_table.tex": "8487954cd161327be5ef7ec868ac88093deda386784818ecf2c25279b8ed7c78",
       "composition_table.tex": "769bb5b5d08f2c86781bbb70a34406da81144589decdb84c363248e399d8906f",
