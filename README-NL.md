@@ -7,7 +7,7 @@ De herbeoordeling van november 2026 vervangt de eerdere brede bewijsclaims door 
 ## Resultaten
 
 - De formule `b*(b+1)*(b**(k-3)-1)` geeft vaste punten van de ongevulde 1089-trick-map voor `b >= 3`, `k >= 5`. De decimale familie hoort bij [OEIS A393794](https://oeis.org/A393794).
-- Het eerdere uniciteitsvermoeden is weerlegd: `108910890` en `109999890` zijn beide negencijferige vaste punten. Een constructie levert aanvullende voorbeelden bij iedere lengte vanaf negen cijfers.
+- Het eerdere uniciteitsvermoeden is weerlegd: `108910890` en `109999890` zijn beide negencijferige vaste punten. Een constructie levert aanvullende voorbeelden bij iedere lengte vanaf negen cijfers. Jingwen Fan heeft onafhankelijk dezelfde weerlegging gepubliceerd ([doi:10.5281/zenodo.24647793](https://doi.org/10.5281/zenodo.24647793)). Een correctie van A393794 staat als concept bij de OEIS ter beoordeling.
 - Vaste cijferbreedte en natuurlijke cijferlengte leveren verschillende systemen op. Die conventies staan nu expliciet in de definities en code.
 - Exact gewogen inputklassen reproduceren de basintellingen, waaronder de twee oorspronkelijke grote vastepuntbasins. Het tellen van cycli en de entropie zijn gecorrigeerd. Een onafhankelijke directe enumeratie controleert kleinere domeinen.
 

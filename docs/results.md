@@ -12,7 +12,7 @@ The revised [Paper A](../papers/paper_A.pdf) supplies mathematical arguments; [P
 | Fixed-width digit sum followed by reversal has `b-1` positive fixed points, plus zero. | Width `k >= 1`, `b >= 2`. | M-PROJECTED-COUNT |
 | Descending-sort and palindrome counts; complement-multiset identity; corrected repunit, size-bound and descent statements. | Explicit conditions in Paper A; elementary results, no priority claim. | A-SORTCOUNT, A-PALCOUNT, A-MULTISET, A-BOUND, A-DESCENT |
 
-In decimal, `108910890` and the formula term `109999890` are distinct nine-digit trick fixed points. The original all-length uniqueness conjecture, also present in the A393794 comments when consulted, is false. The formula entry remains useful as a defined subfamily. The entire fixed-point set has not been classified here.
+In decimal, `108910890` and the formula term `109999890` are distinct nine-digit trick fixed points. The original all-length uniqueness conjecture, also present in the A393794 comments when consulted, is false. Jingwen Fan independently gave the same counterexample and family on 29 November 2026 (see [references](references.md)). A correction to A393794 is pending as an OEIS draft. The formula entry remains useful as a defined subfamily. The entire fixed-point set has not been classified here.
 
 ## Exact finite computations
 

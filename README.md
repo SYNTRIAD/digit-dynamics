@@ -7,7 +7,7 @@ The November 2026 reassessment replaces the original proof-status labels and fiv
 ## Results and corrections
 
 - For the **unpadded** base-`b` trick map, `b*(b+1)*(b**(k-3)-1)` is a fixed point for `b >= 3`, `k >= 5`. The decimal formula is associated with [OEIS A393794](https://oeis.org/A393794).
-- Reverse multiples produce additional fixed points. The former uniqueness conjecture is false: both `108910890` and `109999890` are nine-digit fixed points. The revised proof constructs distinct examples at every length from nine onward.
+- Reverse multiples produce additional fixed points. The former uniqueness conjecture is false: both `108910890` and `109999890` are nine-digit fixed points. The revised proof constructs distinct examples at every length from nine onward. Jingwen Fan independently published the same disproof ([doi:10.5281/zenodo.24647793](https://doi.org/10.5281/zenodo.24647793)). A correction to A393794 is pending as an OEIS draft.
 - Fixed-width strings and natural-width integers give different dynamics. The implementation and proofs specify the convention for each result.
 - Exact weighted partitions reproduce finite-domain basin counts, including the original two large fixed-point basins over `1000..9999999`. Cycle identities and entropy have been corrected. An independent direct enumerator checks smaller domains.
 

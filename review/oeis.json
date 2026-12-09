@@ -9,8 +9,10 @@
       "status": "approved",
       "scope": "direct digit-dynamics result",
       "correction": "Formula remains fixed; uniqueness conjecture refuted by 108910890. Entry does not enumerate all fixed points.",
+      "external_disproof": "Jingwen Fan, 2026-11-29, independent disproof with the same counterexample and family; doi:10.5281/zenodo.24647793",
+      "pending_edit": "OEIS draft of 2026-11-29: name replaced by the formula, uniqueness comment restricted to n = 1..4, example 108910890 and a link to Fan added. On 2026-11-29 an editor returned it to editing status, asking that the Fan link precede the Havenaar link. Not published as of 2026-12-09.",
       "url": "https://oeis.org/A393794",
-      "checked": "2026-11-18",
+      "checked": "2026-12-09",
       "access_note": "Primary page or indexed primary content; some direct requests returned HTTP 403."
     },
     {

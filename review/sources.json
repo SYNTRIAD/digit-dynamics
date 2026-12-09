@@ -4,9 +4,16 @@
       "id": "OEIS-A393794",
       "url": "https://oeis.org/A393794",
       "type": "primary_database",
-      "checked": "2026-11-18",
+      "checked": "2026-12-09",
       "access": "primary indexed page; direct access sometimes returns HTTP 403",
-      "finding": "Formula family and approved status; page conjectures uniqueness. The present review disproves uniqueness at length 9 and above. No OEIS edit was made."
+      "finding": "Formula family and approved status; published page still conjectures uniqueness. The present review disproves uniqueness at length 9 and above. No OEIS edit was made during the 2026-11-18 review; a correction crediting Jingwen Fan was drafted on 2026-11-29 and is not yet published."
+    },
+    {
+      "id": "FAN-2026-A393794",
+      "url": "https://doi.org/10.5281/zenodo.24647793",
+      "type": "independent_disproof",
+      "checked": "2026-12-09",
+      "finding": "Independent disproof of the A393794 uniqueness conjecture: counterexample 108910890, family 10890*(10^(n-1)+1) for n >= 5 (identical to M_(10,g) of paper_A cor:nonunique with g = n-5), lift 10k for k in A001232, exhaustive search to 10^9-1 and Lean 4 proof. Code at https://github.com/study8677/obscure-conjectures/tree/main/oeis-a393794-1089-fixed-points. Not available at the 2026-11-18 review."
     },
     {
       "id": "OEIS-A001232",
